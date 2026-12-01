@@ -1756,11 +1756,29 @@ var ptx_lunr_docs = [
   "body": "  According to postal regulations, the girth plus the length of a parcel sent by mail may not exceed 108 in. What is the largest possible volume of a rectangular parcel with a square end that can be sent by mail? (Note: Girth is the perimeter of the square end.)   "
 },
 {
+  "id": "activities-26",
+  "level": "1",
+  "url": "activities-26.html",
+  "type": "Worksheet",
+  "number": "3.24",
+  "title": "Distance from Velocity",
+  "body": " Distance from Velocity    A car starts driving due south at noon and travels with the velocity shown in (where the velocity is in miles per hour, and the time is in hours past noon).  A truck starts in the same place at 1 P.M. and travels due south at a constant 50 mph .   A graph of the velocity of the car (in mph) versus time (in hours after noon).   The graph of a car's velocity.    s(x)=36*x*exp(1-x\/2)  a = 1             How far does the truck travel between 1:00 and 3:00? How can you use the graph to visualize this?      How far away from the starting place is the car when the truck starts?      During the period that the car is ahead of the truck, when is the distance between them the greatest, and what is the distance?      When does the truck overtake the car, and how far have both travelled at that time?     "
+},
+{
+  "id": "activities-26-2",
+  "level": "2",
+  "url": "activities-26.html#activities-26-2",
+  "type": "Worksheet Exercise",
+  "number": "3.24.1",
+  "title": "",
+  "body": "  A car starts driving due south at noon and travels with the velocity shown in (where the velocity is in miles per hour, and the time is in hours past noon).  A truck starts in the same place at 1 P.M. and travels due south at a constant 50 mph .   A graph of the velocity of the car (in mph) versus time (in hours after noon).   The graph of a car's velocity.    s(x)=36*x*exp(1-x\/2)  a = 1             How far does the truck travel between 1:00 and 3:00? How can you use the graph to visualize this?      How far away from the starting place is the car when the truck starts?      During the period that the car is ahead of the truck, when is the distance between them the greatest, and what is the distance?      When does the truck overtake the car, and how far have both travelled at that time?    "
+},
+{
   "id": "decimals_and_sums",
   "level": "1",
   "url": "decimals_and_sums.html",
   "type": "Worksheet",
-  "number": "3.24",
+  "number": "3.25",
   "title": "Repeating Decimals and Summation",
   "body": " Repeating Decimals and Summation   In this activity, we will answer the question Why is ? by using approximations and taking a limit, and we will develop notation and concepts that we will need for defining the definite integral of a function.     What do each of the first three s in mean?      What does the over-line in mean?      For notational ease, we will let be the approximation to that stops after digits past the decimal, so and , for example.  Note that      Express as a sum.      How would you express as a sum?     Note that each of the terms in our sums have the form where is some integer, for example,     Imagine a simple computer programming language where there is a function sum so that could be computed by sum(9\/10^k, k=1..4) . We call the index variable or just the index , and in this case, the lower summation limit (or just lower limit ) is and the upper limit is .     How would you express using the sum function?      How would you express using the sum function?     The mathematical notation for a sum such as we have just seen, called summation notation or sometimes sigma notation , uses a modified Greek capital (sigma), with the index variable and the lower limit placed below and the upper limit placed above (sometimes with the index variable repeated):     Express each of the above sums, and , using summation notation. That is, express and using summation notation.      Express using summation notation.    Note that , and, because for any non-zero , we adopt the convention that for a variable , .      What would the expression mean? Can you calculate the sum?      What would the expression mean? Can you calculate the sum?      What would the expression mean? Can you calculate the sum?    To make things a little easier to see for the next few steps in our process, we note that all the terms in our summations share a common factor of , so, We will let be defined so that , so, for example, , and to make a connection with something we did several weeks ago, we also note that where and .    Recall that for any , and for any positive integer , and so, as long as ,      Rewrite using and use that expression to rewrite .      Rewrite using and use that expression to rewrite .      Use to rewrite .      Let be any positive integer, and use to rewrite .      Let be any positive integer, and use the fact that to rewrite and simplify .     We are now set to explain why .    Note that . Using your result from , calculate .    "
 },
@@ -1778,7 +1796,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "decimals_and_sums.html#decimals_and_sums-3",
   "type": "Worksheet Exercise",
-  "number": "3.24.1",
+  "number": "3.25.1",
   "title": "",
   "body": "  What do each of the first three s in mean?   "
 },
@@ -1787,7 +1805,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "decimals_and_sums.html#decimals_and_sums-4",
   "type": "Worksheet Exercise",
-  "number": "3.24.2",
+  "number": "3.25.2",
   "title": "",
   "body": "  What does the over-line in mean?   "
 },
@@ -1796,7 +1814,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "decimals_and_sums.html#decimals_and_sums-5",
   "type": "Worksheet Exercise",
-  "number": "3.24.3",
+  "number": "3.25.3",
   "title": "",
   "body": "  For notational ease, we will let be the approximation to that stops after digits past the decimal, so and , for example.  Note that      Express as a sum.      How would you express as a sum?    "
 },
@@ -1805,7 +1823,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "decimals_and_sums.html#decimals_and_sums-7",
   "type": "Worksheet Exercise",
-  "number": "3.24.4",
+  "number": "3.25.4",
   "title": "",
   "body": "  Imagine a simple computer programming language where there is a function sum so that could be computed by sum(9\/10^k, k=1..4) . We call the index variable or just the index , and in this case, the lower summation limit (or just lower limit ) is and the upper limit is .     How would you express using the sum function?      How would you express using the sum function?    "
 },
@@ -1823,7 +1841,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "decimals_and_sums.html#decimals_and_sums-9",
   "type": "Worksheet Exercise",
-  "number": "3.24.5",
+  "number": "3.25.5",
   "title": "",
   "body": "  Express each of the above sums, and , using summation notation. That is, express and using summation notation.   "
 },
@@ -1832,7 +1850,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "decimals_and_sums.html#decimals_and_sums-10",
   "type": "Worksheet Exercise",
-  "number": "3.24.6",
+  "number": "3.25.6",
   "title": "",
   "body": "  Express using summation notation.    Note that , and, because for any non-zero , we adopt the convention that for a variable , .   "
 },
@@ -1841,7 +1859,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "decimals_and_sums.html#decimals_and_sums-11",
   "type": "Worksheet Exercise",
-  "number": "3.24.7",
+  "number": "3.25.7",
   "title": "",
   "body": "  What would the expression mean? Can you calculate the sum?   "
 },
@@ -1850,7 +1868,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "decimals_and_sums.html#decimals_and_sums-12",
   "type": "Worksheet Exercise",
-  "number": "3.24.8",
+  "number": "3.25.8",
   "title": "",
   "body": "  What would the expression mean? Can you calculate the sum?   "
 },
@@ -1859,7 +1877,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "decimals_and_sums.html#decimals_and_sums-13",
   "type": "Worksheet Exercise",
-  "number": "3.24.9",
+  "number": "3.25.9",
   "title": "",
   "body": "  What would the expression mean? Can you calculate the sum?   "
 },
@@ -1868,7 +1886,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "decimals_and_sums.html#decimals_and_sums-15",
   "type": "Worksheet Exercise",
-  "number": "3.24.10",
+  "number": "3.25.10",
   "title": "",
   "body": "  Recall that for any , and for any positive integer , and so, as long as ,      Rewrite using and use that expression to rewrite .      Rewrite using and use that expression to rewrite .      Use to rewrite .      Let be any positive integer, and use to rewrite .      Let be any positive integer, and use the fact that to rewrite and simplify .    "
 },
@@ -1877,7 +1895,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "decimals_and_sums.html#decimals_and_sums-17",
   "type": "Worksheet Exercise",
-  "number": "3.24.11",
+  "number": "3.25.11",
   "title": "",
   "body": "  Note that . Using your result from , calculate .   "
 },
@@ -1886,7 +1904,7 @@ var ptx_lunr_docs = [
   "level": "1",
   "url": "calculating-the-volume-of-a-vase.html",
   "type": "Worksheet",
-  "number": "3.25",
+  "number": "3.26",
   "title": "Calculating the Volume of a Vase",
   "body": " Calculating the Volume of a Vase   Objectives    Estimate the volume of a (theoretical) vase by dividing the vase into small chunks and adding up their volumes.    Consider how a limit could be used to calculate the volume exactly.      Problem Description  A vase has a height of 8 inches and a circular cross-section with the radius (in inches) given by where is the height (in inches) above the base, as shown below in .  Our goal in this activity is to find the volume of the vase.   A vase with circular cross section.    A diagram showing a vase.     r(x)=25*x^3\/864-25*x^2\/72+59*x\/54+2\/3  P(t)=(r(t),t)  Q(t)=(-r(t),t)  h0=3  deltah=0.2  f(x)=h0-sqrt(r(h0)^2\/9-x^2\/9)  rad=((0,h0),(2*r(h0)\/3,f(2*r(h0)\/3)))            \\Delta{}h  r\\left(h\\right)  h       Recall that the volume for a cylinder of (constant) radius and height is given by .    Activity    Let's start by getting an upper and lower bound for the volume of the vase:     In this part we will obtain an upper limit for the volume of the vase.     Where is the radius of the vase largest?      What is the radius at this point?      If the vase were a cylinder with this radius, what would the volume of the cylinder be?       In this part we will obtain a lower limit for the volume of the vase.     Where is the radius of the vase smallest?      What is the radius at this point?      If the vase were a cylinder with this radius, what would the volume of the cylinder be?        Calculate the radius of the vase at (the base), , , and . Use the radius at as an estimate of the radius for the first two inches of height, the radius at as an estimate of the radius for the next two inches of height, and so on. Add up the volumes of these pieces to get an estimate of the volume of the vase.      Calculate the radius of the vase at (the top). Use the radius at as an estimate of the radius for the first two inches of height, the radius at as an estimate of the radius for the next two inches of height, and so on. Add up the volumes of these pieces to get an estimate of the volume of the vase. How does this volume compare to the volumes you found in ?      Decide how can we improve on our estimate of the volume of the vase and implement your plan.      How could we use a limit to calculate the volume of the vase exactly?     "
 },
@@ -1895,7 +1913,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "calculating-the-volume-of-a-vase.html#objective",
   "type": "Objectives",
-  "number": "3.25",
+  "number": "3.26",
   "title": "Objectives",
   "body": " Objectives    Estimate the volume of a (theoretical) vase by dividing the vase into small chunks and adding up their volumes.    Consider how a limit could be used to calculate the volume exactly.    "
 },
@@ -1904,7 +1922,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "calculating-the-volume-of-a-vase.html#gr_vase",
   "type": "Figure",
-  "number": "58",
+  "number": "59",
   "title": "",
   "body": " A vase with circular cross section.    A diagram showing a vase.     r(x)=25*x^3\/864-25*x^2\/72+59*x\/54+2\/3  P(t)=(r(t),t)  Q(t)=(-r(t),t)  h0=3  deltah=0.2  f(x)=h0-sqrt(r(h0)^2\/9-x^2\/9)  rad=((0,h0),(2*r(h0)\/3,f(2*r(h0)\/3)))            \\Delta{}h  r\\left(h\\right)  h      "
 },
@@ -1913,7 +1931,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "calculating-the-volume-of-a-vase.html#activity",
   "type": "Activity",
-  "number": "59",
+  "number": "60",
   "title": "Activity.",
   "body": " Activity    Let's start by getting an upper and lower bound for the volume of the vase:     In this part we will obtain an upper limit for the volume of the vase.     Where is the radius of the vase largest?      What is the radius at this point?      If the vase were a cylinder with this radius, what would the volume of the cylinder be?       In this part we will obtain a lower limit for the volume of the vase.     Where is the radius of the vase smallest?      What is the radius at this point?      If the vase were a cylinder with this radius, what would the volume of the cylinder be?        Calculate the radius of the vase at (the base), , , and . Use the radius at as an estimate of the radius for the first two inches of height, the radius at as an estimate of the radius for the next two inches of height, and so on. Add up the volumes of these pieces to get an estimate of the volume of the vase.      Calculate the radius of the vase at (the top). Use the radius at as an estimate of the radius for the first two inches of height, the radius at as an estimate of the radius for the next two inches of height, and so on. Add up the volumes of these pieces to get an estimate of the volume of the vase. How does this volume compare to the volumes you found in ?      Decide how can we improve on our estimate of the volume of the vase and implement your plan.      How could we use a limit to calculate the volume of the vase exactly?    "
 },
@@ -1940,7 +1958,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "handouts-3.html#example_deriv_const_four",
   "type": "Example",
-  "number": "60",
+  "number": "61",
   "title": "",
   "body": "  Let . That is, no matter what value of we input into , the output will be . Then the derivative of is given by For every value of , . One way to think about this is that in the limit , the numerator is  , while the denominator is approaching  . This means that the expression is identical with except when . Thus,    "
 },
@@ -1958,7 +1976,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "handouts-3.html#thm_derivs_of_constants",
   "type": "Theorem",
-  "number": "61",
+  "number": "62",
   "title": "Derivatives of Constant Functions.",
   "body": " Derivatives of Constant Functions   For any constant value , if (for all values of ), then .    The proof is identical to with replaced by .   "
 },
@@ -1967,7 +1985,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "handouts-3.html#thm_derivs_powers_of_x",
   "type": "Theorem",
-  "number": "62",
+  "number": "63",
   "title": "Derivatives of Powers of <span class=\"process-math\">\\(x\\)<\/span>.",
   "body": " Derivatives of Powers of   For any non-zero real number , if , then .    We will examine three cases: when is a positive rational number, when is a negative rational number, and when is irrational.   Positive Rational  Let where is positive and rational, then there are positive integers, and so that , and thus . Then     Negative Rational  Let where is negative and rational, then there are positive integers, and so that , and thus . Then   At this point, our limit is the same as in the positive rational case except for the factor , and so making the same algebraic manipulations, we have     Irrational  We now examine the case where is not rational. We cannot calculate this derivative directly, but have to use the fact that the rational numbers are dense in the real numbers. Essentially, this means that there must be a sequence or rational numbers, so that .  We can then define function , and note that , and by continuity,     "
 },
@@ -1976,7 +1994,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "handouts-3.html#thm_deriv_sums_and_constant_multiples",
   "type": "Theorem",
-  "number": "63",
+  "number": "64",
   "title": "Sums and Constant Multiples of Derivatives.",
   "body": " Sums and Constant Multiples of Derivatives   Let and be any functions that have derivatives on a shared domain, and let and be any (constant) real numbers. Then    "
 },
@@ -1985,7 +2003,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "handouts-3.html#handouts-3-8",
   "type": "Checkpoint",
-  "number": "64",
+  "number": "65",
   "title": "",
   "body": "  Find the derivative of .     .   "
 },
@@ -2003,7 +2021,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "deriv_basic.html#deriv_basic-2",
   "type": "Theorem",
-  "number": "65",
+  "number": "66",
   "title": "Constant Functions.",
   "body": " Constant Functions   For any constant, ,   "
 },
@@ -2012,7 +2030,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "deriv_basic.html#deriv_basic-3",
   "type": "Theorem",
-  "number": "66",
+  "number": "67",
   "title": "Power Functions.",
   "body": " Power Functions   For any constant, ,    "
 },
@@ -2021,7 +2039,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "deriv_basic.html#deriv_basic-4",
   "type": "Theorem",
-  "number": "67",
+  "number": "68",
   "title": "Sine.",
   "body": " Sine       "
 },
@@ -2030,7 +2048,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "deriv_basic.html#deriv_basic-5",
   "type": "Theorem",
-  "number": "68",
+  "number": "69",
   "title": "Cosine.",
   "body": " Cosine       "
 },
@@ -2039,7 +2057,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "deriv_basic.html#deriv_basic-6",
   "type": "Theorem",
-  "number": "69",
+  "number": "70",
   "title": "Natural Exponential.",
   "body": " Natural Exponential       "
 },
@@ -2057,7 +2075,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "deriv_combinations.html#deriv_combinations-2",
   "type": "Theorem",
-  "number": "70",
+  "number": "71",
   "title": "Constant Multiple.",
   "body": " Constant Multiple   For any constant and any differentiable function ,    "
 },
@@ -2066,7 +2084,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "deriv_combinations.html#deriv_combinations-3",
   "type": "Theorem",
-  "number": "71",
+  "number": "72",
   "title": "Sums and Differences.",
   "body": " Sums and Differences   For any differentiable functions and ,   "
 },
@@ -2075,7 +2093,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "deriv_combinations.html#deriv_combinations-4",
   "type": "Theorem",
-  "number": "72",
+  "number": "73",
   "title": "Products.",
   "body": " Products   For any differentiable functions and ,    "
 },
@@ -2084,7 +2102,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "deriv_combinations.html#deriv_combinations-5",
   "type": "Theorem",
-  "number": "73",
+  "number": "74",
   "title": "Quotients.",
   "body": " Quotients   For any differentiable functions and , for any where ,   "
 },
@@ -2093,7 +2111,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "deriv_combinations.html#deriv_combinations-6",
   "type": "Theorem",
-  "number": "74",
+  "number": "75",
   "title": "Compositions.",
   "body": " Compositions   For any differentiable functions and ,    "
 },
@@ -2120,7 +2138,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "deriv_shortcuts-5.html#deriv_shortcuts-5-2",
   "type": "Example",
-  "number": "75",
+  "number": "76",
   "title": "The Derivative of <span class=\"process-math\">\\(\\tan(x)\\)<\/span>.",
   "body": " The Derivative of   Let consider . Then    "
 },
@@ -2129,7 +2147,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "deriv_shortcuts-5.html#deriv_shortcuts-5-3",
   "type": "Example",
-  "number": "76",
+  "number": "77",
   "title": "The Derivative of <span class=\"process-math\">\\(\\sec(x)\\)<\/span>.",
   "body": " The Derivative of   Let . Then    "
 },
