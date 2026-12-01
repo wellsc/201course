@@ -55,6 +55,7 @@
       <xi:include href="./activities/ImplicitCurve/ImplicitCurve.ptx"/>
       <xi:include href="./activities/RelatedRatesProblems/RelatedRates.ptx"/>
       <xi:include href="./activities/OptimizationProblems/OptimizationProblems.ptx"/>
+      <xi:include href="./activities/CarTruck/CarTruck.ptx"/>
       <xi:include href="./activities/NineNinths/NineNinths.ptx"/>
       <xi:include href="./activities/VaseVolume/VaseVolume.ptx"/>
 

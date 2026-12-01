@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<worksheet  xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>Distance from Velocity</title>
+  <exercise>
+    <introduction>
+<p>
+  A <em>car</em> starts driving due south at noon and travels with the
+  velocity shown in <xref ref="cvel"/> (where the velocity is in miles
+  per hour, and the time is in hours past noon).
+</p>
+<p>
+  A <em>truck</em> starts in the same place at 1<nbsp/>P.M. and travels
+  due south at a <em>constant 50<nbsp/>mph</em>.
+</p>
+<figure xml:id="cvel" >
+  <caption>A graph of the velocity of the car (in mph) versus time (in hours after noon).</caption>
+  <image width="50%" >
+    <description><p>The graph of a car's velocity.</p></description>
+    <xi:include href="./car-truck-fig.xml" />
+  </image>
+</figure>
+    </introduction>
+    <task>
+      <statement>
+<p>
+  How far does the truck travel between 1:00 and 3:00? How can you use
+  the graph to visualize this?
+</p>
+      </statement>
+    </task>
+    <task>
+      <statement>
+<p>
+  How far away from the starting place is the car when the truck starts?
+</p>
+      </statement>
+    </task>
+    <task>
+      <statement>
+<p>
+  During the period that the car is ahead of the truck, when is the
+  distance between them the greatest, and what <em>is</em> the distance?
+</p>
+      </statement>
+    </task>
+    <task>
+      <statement>
+<p>
+  When does the truck overtake the car, and how far have both travelled
+  at that time?
+</p>
+      </statement>
+    </task>
+  </exercise>
+
+</worksheet>

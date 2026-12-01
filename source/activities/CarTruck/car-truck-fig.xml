@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<prefigure xmlns="https://prefigure.org" label="prefig-car-truck" >
+<diagram dimensions="(600,600)" margins="35">
+  <definition>s(x)=36*x*exp(1-x/2)</definition>
+  <definition>a = 1</definition>
+  <coordinates bbox="(-1,-5,11,90)">
+    <grid-axes />
+    <graph function="s" domain="(0,85)" N="800" />
+  </coordinates>
+
+</diagram>
+</prefigure>
