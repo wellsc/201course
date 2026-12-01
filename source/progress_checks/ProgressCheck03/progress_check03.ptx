@@ -403,12 +403,12 @@
                                                 Repeat <xref ref="pc3_task_tangent_line,pc3_task_radial_line,pc3_task_radial_tangent"/> for an unspecified point <m>(a,b)</m> on the circle.
                                 </p>
                         </statement>
-                </task>
                 <answer>
                         <p>
                                         The tangent line will have equation <m>y=\frac{-a}{b}(x-a)+b</m> and the radial line will have equation <m>y=\frac{b}{a}x</m>.
                         </p>
                 </answer>
+                </task>
         </exercise>
         </page>
 </worksheet>
