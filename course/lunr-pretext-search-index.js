@@ -1756,11 +1756,137 @@ var ptx_lunr_docs = [
   "body": "  According to postal regulations, the girth plus the length of a parcel sent by mail may not exceed 108 in. What is the largest possible volume of a rectangular parcel with a square end that can be sent by mail? (Note: Girth is the perimeter of the square end.)   "
 },
 {
+  "id": "decimals_and_sums",
+  "level": "1",
+  "url": "decimals_and_sums.html",
+  "type": "Worksheet",
+  "number": "3.24",
+  "title": "Repeating Decimals and Summation",
+  "body": " Repeating Decimals and Summation   In this activity, we will answer the question Why is ? by using approximations and taking a limit, and we will develop notation and concepts that we will need for defining the definite integral of a function.     What do each of the first three s in mean?      What does the over-line in mean?      For notational ease, we will let be the approximation to that stops after digits past the decimal, so and , for example.  Note that      Express as a sum.      How would you express as a sum?     Note that each of the terms in our sums have the form where is some integer, for example,     Imagine a simple computer programming language where there is a function sum so that could be computed by sum(9\/10^k, k=1..4) . We call the index variable or just the index , and in this case, the lower summation limit (or just lower limit ) is and the upper limit is .     How would you express using the sum function?      How would you express using the sum function?     The mathematical notation for a sum such as we have just seen, called summation notation or sometimes sigma notation , uses a modified Greek capital (sigma), with the index variable and the lower limit placed below and the upper limit placed above (sometimes with the index variable repeated):     Express each of the above sums, and , using summation notation. That is, express and using summation notation.      Express using summation notation.    Note that , and, because for any non-zero , we adopt the convention that for a variable , .      What would the expression mean? Can you calculate the sum?      What would the expression mean? Can you calculate the sum?      What would the expression mean? Can you calculate the sum?    To make things a little easier to see for the next few steps in our process, we note that all the terms in our summations share a common factor of , so, We will let be defined so that , so, for example, , and to make a connection with something we did several weeks ago, we also note that where and .    Recall that for any , and for any positive integer , and so, as long as ,      Rewrite using and use that expression to rewrite .      Rewrite using and use that expression to rewrite .      Use to rewrite .      Let be any positive integer, and use to rewrite .      Let be any positive integer, and use the fact that to rewrite and simplify .     We are now set to explain why .    Note that . Using your result from , calculate .    "
+},
+{
+  "id": "decimals_and_sums-2-1",
+  "level": "2",
+  "url": "decimals_and_sums.html#decimals_and_sums-2-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "definite integral "
+},
+{
+  "id": "decimals_and_sums-3",
+  "level": "2",
+  "url": "decimals_and_sums.html#decimals_and_sums-3",
+  "type": "Worksheet Exercise",
+  "number": "3.24.1",
+  "title": "",
+  "body": "  What do each of the first three s in mean?   "
+},
+{
+  "id": "decimals_and_sums-4",
+  "level": "2",
+  "url": "decimals_and_sums.html#decimals_and_sums-4",
+  "type": "Worksheet Exercise",
+  "number": "3.24.2",
+  "title": "",
+  "body": "  What does the over-line in mean?   "
+},
+{
+  "id": "decimals_and_sums-5",
+  "level": "2",
+  "url": "decimals_and_sums.html#decimals_and_sums-5",
+  "type": "Worksheet Exercise",
+  "number": "3.24.3",
+  "title": "",
+  "body": "  For notational ease, we will let be the approximation to that stops after digits past the decimal, so and , for example.  Note that      Express as a sum.      How would you express as a sum?    "
+},
+{
+  "id": "decimals_and_sums-7",
+  "level": "2",
+  "url": "decimals_and_sums.html#decimals_and_sums-7",
+  "type": "Worksheet Exercise",
+  "number": "3.24.4",
+  "title": "",
+  "body": "  Imagine a simple computer programming language where there is a function sum so that could be computed by sum(9\/10^k, k=1..4) . We call the index variable or just the index , and in this case, the lower summation limit (or just lower limit ) is and the upper limit is .     How would you express using the sum function?      How would you express using the sum function?    "
+},
+{
+  "id": "decimals_and_sums-8",
+  "level": "2",
+  "url": "decimals_and_sums.html#decimals_and_sums-8",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "summation notation sigma notation "
+},
+{
+  "id": "decimals_and_sums-9",
+  "level": "2",
+  "url": "decimals_and_sums.html#decimals_and_sums-9",
+  "type": "Worksheet Exercise",
+  "number": "3.24.5",
+  "title": "",
+  "body": "  Express each of the above sums, and , using summation notation. That is, express and using summation notation.   "
+},
+{
+  "id": "decimals_and_sums-10",
+  "level": "2",
+  "url": "decimals_and_sums.html#decimals_and_sums-10",
+  "type": "Worksheet Exercise",
+  "number": "3.24.6",
+  "title": "",
+  "body": "  Express using summation notation.    Note that , and, because for any non-zero , we adopt the convention that for a variable , .   "
+},
+{
+  "id": "decimals_and_sums-11",
+  "level": "2",
+  "url": "decimals_and_sums.html#decimals_and_sums-11",
+  "type": "Worksheet Exercise",
+  "number": "3.24.7",
+  "title": "",
+  "body": "  What would the expression mean? Can you calculate the sum?   "
+},
+{
+  "id": "decimals_and_sums-12",
+  "level": "2",
+  "url": "decimals_and_sums.html#decimals_and_sums-12",
+  "type": "Worksheet Exercise",
+  "number": "3.24.8",
+  "title": "",
+  "body": "  What would the expression mean? Can you calculate the sum?   "
+},
+{
+  "id": "decimals_and_sums-13",
+  "level": "2",
+  "url": "decimals_and_sums.html#decimals_and_sums-13",
+  "type": "Worksheet Exercise",
+  "number": "3.24.9",
+  "title": "",
+  "body": "  What would the expression mean? Can you calculate the sum?   "
+},
+{
+  "id": "decimals_and_sums-15",
+  "level": "2",
+  "url": "decimals_and_sums.html#decimals_and_sums-15",
+  "type": "Worksheet Exercise",
+  "number": "3.24.10",
+  "title": "",
+  "body": "  Recall that for any , and for any positive integer , and so, as long as ,      Rewrite using and use that expression to rewrite .      Rewrite using and use that expression to rewrite .      Use to rewrite .      Let be any positive integer, and use to rewrite .      Let be any positive integer, and use the fact that to rewrite and simplify .    "
+},
+{
+  "id": "decimals_and_sums-17",
+  "level": "2",
+  "url": "decimals_and_sums.html#decimals_and_sums-17",
+  "type": "Worksheet Exercise",
+  "number": "3.24.11",
+  "title": "",
+  "body": "  Note that . Using your result from , calculate .   "
+},
+{
   "id": "calculating-the-volume-of-a-vase",
   "level": "1",
   "url": "calculating-the-volume-of-a-vase.html",
   "type": "Worksheet",
-  "number": "3.24",
+  "number": "3.25",
   "title": "Calculating the Volume of a Vase",
   "body": " Calculating the Volume of a Vase   Objectives    Estimate the volume of a (theoretical) vase by dividing the vase into small chunks and adding up their volumes.    Consider how a limit could be used to calculate the volume exactly.      Problem Description  A vase has a height of 8 inches and a circular cross-section with the radius (in inches) given by where is the height (in inches) above the base, as shown below in .  Our goal in this activity is to find the volume of the vase.   A vase with circular cross section.    A diagram showing a vase.     r(x)=25*x^3\/864-25*x^2\/72+59*x\/54+2\/3  P(t)=(r(t),t)  Q(t)=(-r(t),t)  h0=3  deltah=0.2  f(x)=h0-sqrt(r(h0)^2\/9-x^2\/9)  rad=((0,h0),(2*r(h0)\/3,f(2*r(h0)\/3)))            \\Delta{}h  r\\left(h\\right)  h       Recall that the volume for a cylinder of (constant) radius and height is given by .    Activity    Let's start by getting an upper and lower bound for the volume of the vase:     In this part we will obtain an upper limit for the volume of the vase.     Where is the radius of the vase largest?      What is the radius at this point?      If the vase were a cylinder with this radius, what would the volume of the cylinder be?       In this part we will obtain a lower limit for the volume of the vase.     Where is the radius of the vase smallest?      What is the radius at this point?      If the vase were a cylinder with this radius, what would the volume of the cylinder be?        Calculate the radius of the vase at (the base), , , and . Use the radius at as an estimate of the radius for the first two inches of height, the radius at as an estimate of the radius for the next two inches of height, and so on. Add up the volumes of these pieces to get an estimate of the volume of the vase.      Calculate the radius of the vase at (the top). Use the radius at as an estimate of the radius for the first two inches of height, the radius at as an estimate of the radius for the next two inches of height, and so on. Add up the volumes of these pieces to get an estimate of the volume of the vase. How does this volume compare to the volumes you found in ?      Decide how can we improve on our estimate of the volume of the vase and implement your plan.      How could we use a limit to calculate the volume of the vase exactly?     "
 },
@@ -1769,7 +1895,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "calculating-the-volume-of-a-vase.html#objective",
   "type": "Objectives",
-  "number": "3.24",
+  "number": "3.25",
   "title": "Objectives",
   "body": " Objectives    Estimate the volume of a (theoretical) vase by dividing the vase into small chunks and adding up their volumes.    Consider how a limit could be used to calculate the volume exactly.    "
 },
@@ -1790,132 +1916,6 @@ var ptx_lunr_docs = [
   "number": "59",
   "title": "Activity.",
   "body": " Activity    Let's start by getting an upper and lower bound for the volume of the vase:     In this part we will obtain an upper limit for the volume of the vase.     Where is the radius of the vase largest?      What is the radius at this point?      If the vase were a cylinder with this radius, what would the volume of the cylinder be?       In this part we will obtain a lower limit for the volume of the vase.     Where is the radius of the vase smallest?      What is the radius at this point?      If the vase were a cylinder with this radius, what would the volume of the cylinder be?        Calculate the radius of the vase at (the base), , , and . Use the radius at as an estimate of the radius for the first two inches of height, the radius at as an estimate of the radius for the next two inches of height, and so on. Add up the volumes of these pieces to get an estimate of the volume of the vase.      Calculate the radius of the vase at (the top). Use the radius at as an estimate of the radius for the first two inches of height, the radius at as an estimate of the radius for the next two inches of height, and so on. Add up the volumes of these pieces to get an estimate of the volume of the vase. How does this volume compare to the volumes you found in ?      Decide how can we improve on our estimate of the volume of the vase and implement your plan.      How could we use a limit to calculate the volume of the vase exactly?    "
-},
-{
-  "id": "decimals_and_sums",
-  "level": "1",
-  "url": "decimals_and_sums.html",
-  "type": "Worksheet",
-  "number": "3.25",
-  "title": "Repeating Decimals and Summation",
-  "body": " Repeating Decimals and Summation   In this activity, we will answer the question Why is ? by using approximations and taking a limit, and we will develop notation and concepts that we will need for defining the definite integral of a function.     What do each of the first three s in mean?      What does the over-line in mean?      For notational ease, we will let be the approximation to that stops after digits past the decimal, so and , for example.  Note that      Express as a sum.      How would you express as a sum?     Note that each of the terms in our sums have the form where is some integer, for example,     Imagine a simple computer programming language where there is a function sum so that could be computed by sum(9\/10^k, k=1..4) . We call the index variable or just the index , and in this case, the lower summation limit (or just lower limit ) is and the upper limit is .     How would you express using the sum function?      How would you express using the sum function?     The mathematical notation for a sum such as we have just seen, called summation notation or sometimes sigma notation , uses a modified Greek capital (sigma), with the index variable and the lower limit placed below and the upper limit placed above (sometimes with the index variable repeated):     Express each of the above sums, and , using summation notation. That is, express and using summation notation.      Express using summation notation.    Note that , and, because for any non-zero , we adopt the convention that for a variable , .      What would the expression mean? Can you calculate the sum?      What would the expression mean? Can you calculate the sum?      What would the expression mean? Can you calculate the sum?    To make things a little easier to see for the next few steps in our process, we note that all the terms in our summations share a common factor of , so, We will let be defined so that , so, for example, , and to make a connection with something we did several weeks ago, we also note that where and .    Recall that for any , and for any positive integer , and so, as long as ,      Rewrite using and use that expression to rewrite .      Rewrite using and use that expression to rewrite .      Use to rewrite .      Let be any positive integer, and use to rewrite .      Let be any positive integer, and use the fact that to rewrite and simplify .     We are now set to explain why .    Note that . Using your result from , calculate .    "
-},
-{
-  "id": "decimals_and_sums-2-1",
-  "level": "2",
-  "url": "decimals_and_sums.html#decimals_and_sums-2-1",
-  "type": "Paragraph (with a defined term)",
-  "number": "",
-  "title": "",
-  "body": "definite integral "
-},
-{
-  "id": "decimals_and_sums-3",
-  "level": "2",
-  "url": "decimals_and_sums.html#decimals_and_sums-3",
-  "type": "Worksheet Exercise",
-  "number": "3.25.1",
-  "title": "",
-  "body": "  What do each of the first three s in mean?   "
-},
-{
-  "id": "decimals_and_sums-4",
-  "level": "2",
-  "url": "decimals_and_sums.html#decimals_and_sums-4",
-  "type": "Worksheet Exercise",
-  "number": "3.25.2",
-  "title": "",
-  "body": "  What does the over-line in mean?   "
-},
-{
-  "id": "decimals_and_sums-5",
-  "level": "2",
-  "url": "decimals_and_sums.html#decimals_and_sums-5",
-  "type": "Worksheet Exercise",
-  "number": "3.25.3",
-  "title": "",
-  "body": "  For notational ease, we will let be the approximation to that stops after digits past the decimal, so and , for example.  Note that      Express as a sum.      How would you express as a sum?    "
-},
-{
-  "id": "decimals_and_sums-7",
-  "level": "2",
-  "url": "decimals_and_sums.html#decimals_and_sums-7",
-  "type": "Worksheet Exercise",
-  "number": "3.25.4",
-  "title": "",
-  "body": "  Imagine a simple computer programming language where there is a function sum so that could be computed by sum(9\/10^k, k=1..4) . We call the index variable or just the index , and in this case, the lower summation limit (or just lower limit ) is and the upper limit is .     How would you express using the sum function?      How would you express using the sum function?    "
-},
-{
-  "id": "decimals_and_sums-8",
-  "level": "2",
-  "url": "decimals_and_sums.html#decimals_and_sums-8",
-  "type": "Paragraph (with a defined term)",
-  "number": "",
-  "title": "",
-  "body": "summation notation sigma notation "
-},
-{
-  "id": "decimals_and_sums-9",
-  "level": "2",
-  "url": "decimals_and_sums.html#decimals_and_sums-9",
-  "type": "Worksheet Exercise",
-  "number": "3.25.5",
-  "title": "",
-  "body": "  Express each of the above sums, and , using summation notation. That is, express and using summation notation.   "
-},
-{
-  "id": "decimals_and_sums-10",
-  "level": "2",
-  "url": "decimals_and_sums.html#decimals_and_sums-10",
-  "type": "Worksheet Exercise",
-  "number": "3.25.6",
-  "title": "",
-  "body": "  Express using summation notation.    Note that , and, because for any non-zero , we adopt the convention that for a variable , .   "
-},
-{
-  "id": "decimals_and_sums-11",
-  "level": "2",
-  "url": "decimals_and_sums.html#decimals_and_sums-11",
-  "type": "Worksheet Exercise",
-  "number": "3.25.7",
-  "title": "",
-  "body": "  What would the expression mean? Can you calculate the sum?   "
-},
-{
-  "id": "decimals_and_sums-12",
-  "level": "2",
-  "url": "decimals_and_sums.html#decimals_and_sums-12",
-  "type": "Worksheet Exercise",
-  "number": "3.25.8",
-  "title": "",
-  "body": "  What would the expression mean? Can you calculate the sum?   "
-},
-{
-  "id": "decimals_and_sums-13",
-  "level": "2",
-  "url": "decimals_and_sums.html#decimals_and_sums-13",
-  "type": "Worksheet Exercise",
-  "number": "3.25.9",
-  "title": "",
-  "body": "  What would the expression mean? Can you calculate the sum?   "
-},
-{
-  "id": "decimals_and_sums-15",
-  "level": "2",
-  "url": "decimals_and_sums.html#decimals_and_sums-15",
-  "type": "Worksheet Exercise",
-  "number": "3.25.10",
-  "title": "",
-  "body": "  Recall that for any , and for any positive integer , and so, as long as ,      Rewrite using and use that expression to rewrite .      Rewrite using and use that expression to rewrite .      Use to rewrite .      Let be any positive integer, and use to rewrite .      Let be any positive integer, and use the fact that to rewrite and simplify .    "
-},
-{
-  "id": "decimals_and_sums-17",
-  "level": "2",
-  "url": "decimals_and_sums.html#decimals_and_sums-17",
-  "type": "Worksheet Exercise",
-  "number": "3.25.11",
-  "title": "",
-  "body": "  Note that . Using your result from , calculate .   "
 },
 {
   "id": "handouts-2",
@@ -2428,7 +2428,7 @@ var ptx_lunr_docs = [
   "type": "Worksheet",
   "number": "5.3",
   "title": "Progress Check 3",
-  "body": " Progress Check 3    Maximizing the Volume of a Box   A manufacturer is making boxes by cutting equal sized squares, size by , out of the four corners of a rectangular sheets of cardboard, folding up the sides, and taping them in place.   A Rectangular Sheet with Corners to be Cut Out    A diagram of a 30 by 48 rectangle with squares of size x by x cut out of each corner.     length=48  width=30  x=3  P=( (-length\/2,-width\/2), (-length\/2,width\/2), (length\/2,width\/2), (length\/2,-width\/2) )   ${length}  ${width}  ${length}  ${width}  x  ✂  x  x  x  x  x  x  x          Find a formula for the volume of the resulting box as a function of .           Find the value of that maximizes the volume of the box.     .    First, we note that the domain of is .  Next, we will calculate and determine critical values by finding where the derivative is undefined or zero. so Thus, the derivative is defined for all , and the derivative is zero at and . The only critical value in our domain is . Evaluating at the critical point and at the end points of our domain we have so the maximum occurs at .      Determine the dimensions and volume of the optimal box.    The box will have dimensions and a volume of .        Melting Ice Sheet   A sheet of ice is melting in such a way that the radius is decreasing at a rate of .     How fast is the area of the circle decreasing when the area of the circle is ?           How fast is the area of the circle decreasing when the area of the circle is ?           As time goes on, is the area decreasing more quickly, less quickly, or at a constant rate? Explain how you know.    The area decreases more slowly over time.        Limits and Indeterminate Forms   For each of the following limits:   determine if the limit has an indeterminate form or not, and if it does, state what that form is (such as , , etc.);    evaluate the limit exactly\/analytically. (That is, not by using approximations or graphs.)                       Rewrite as                                   Rewrite as                    Make a hypothesis (you do not need to verify it!) about where is a positive integer.        Limits, Continuity, and Differentiability   The definitions of function, continuity, and differentiability can lead to some strange and unexpected situations. (For an extreme example, there is a strange function known as Thomae's function that is continuous at for every irrational , and discontinuous at for every irrational .)  In this problem, we explore some functions that are a little strange, but not horribly strange.     We saw in class that . Thus, has a removable discontinuity . Define the function by      Explain why is continuous for all real .      Calculate .           Can be repaired ? That is, is it possible to choose a value, , so that is a continuous function?    Yes. Let .         Tangent and Radial Lines of a Circle   For this problem, we will consider the circle centered at the origin with radius . The equation defining this circle is which implicitly defines as a function of (except at ).   The Circle with Radius 5 Centered at the Origin    The circle with radius 5 centered at the origin with the segment from the origin to the point (3,4) shown.     radius=5  P=(3,4)  C=(0,0)    ${radius}  (${C[0]},${C[1]})  (${P[0]},${P[1]})  x^{2}+y^{2}=25          Verify that is on the circle.      Find the equation of the tangent line to the circle at the point .    .      Find the equation of the radial line to the point . That is, the line through the center, , and the point .    .      Explain how you can tell from the equations of the two lines (without graphing!) that they are perpendicular.    The product of the slopes is .      Repeat for an unspecified point on the circle.     The tangent line will have equation and the radial line will have equation .     "
+  "body": " Progress Check 3    Maximizing the Volume of a Box   A manufacturer is making boxes by cutting equal sized squares, size by , out of the four corners of a rectangular sheets of cardboard, folding up the sides, and taping them in place.   A Rectangular Sheet with Corners to be Cut Out    A diagram of a 30 by 48 rectangle with squares of size x by x cut out of each corner.     length=48  width=30  x=3  P=( (-length\/2,-width\/2), (-length\/2,width\/2), (length\/2,width\/2), (length\/2,-width\/2) )   ${length}  ${width}  ${length}  ${width}  x  ✂  x  x  x  x  x  x  x          Find a formula for the volume of the resulting box as a function of .           Find the value of that maximizes the volume of the box.     .    First, we note that the domain of is .  Next, we will calculate and determine critical values by finding where the derivative is undefined or zero. so Thus, the derivative is defined for all , and the derivative is zero at and . The only critical value in our domain is . Evaluating at the critical point and at the end points of our domain we have so the maximum occurs at .      Determine the dimensions and volume of the optimal box.    The box will have dimensions and a volume of .        Melting Ice Sheet   A sheet of ice is melting in such a way that the radius is decreasing at a rate of .     How fast is the area of the circle decreasing when the area of the circle is ?           How fast is the area of the circle decreasing when the area of the circle is ?           As time goes on, is the area decreasing more quickly, less quickly, or at a constant rate? Explain how you know.    The area decreases more slowly over time.        Limits and Indeterminate Forms   For each of the following limits:   determine if the limit has an indeterminate form or not, and if it does, state what that form is (such as , , etc.);    evaluate the limit exactly\/analytically. (That is, not by using approximations or graphs.)                       Rewrite as                                   Rewrite as                    Make a hypothesis (you do not need to verify it!) about where is a positive integer.        Limits, Continuity, and Differentiability   The definitions of function, continuity, and differentiability can lead to some strange and unexpected situations. (For an extreme example, there is a strange function known as Thomae's function that is continuous at for every irrational , and discontinuous at for every irrational .)  In this problem, we explore some functions that are a little strange, but not horribly strange.     We saw in class that . Thus, has a removable discontinuity . Define the function by      Explain why is continuous for all real .      Calculate .           Can be repaired ? That is, is it possible to choose a value, , so that is a continuous function?    Yes. Let .         Tangent and Radial Lines of a Circle   For this problem, we will consider the circle centered at the origin with radius . The equation defining this circle is which implicitly defines as a function of (except at ).   The Circle with Radius 5 Centered at the Origin    The circle with radius 5 centered at the origin with the segment from the origin to the point (3,4) shown.     radius=5  P=(3,4)  C=(0,0)    ${radius}  (${C[0]},${C[1]})  (${P[0]},${P[1]})  x^{2}+y^{2}=25          Verify that is on the circle.      Find the equation of the tangent line to the circle at the point .    .      Find the equation of the radial line to the point . That is, the line through the center, , and the point .    .      Explain how you can tell from the equations of the two lines (without graphing!) that they are perpendicular.    The product of the slopes is .      Repeat for an unspecified point on the circle.    The tangent line will have equation and the radial line will have equation .      "
 },
 {
   "id": "pc3_cut_out_box",
@@ -2473,7 +2473,7 @@ var ptx_lunr_docs = [
   "type": "Worksheet Exercise",
   "number": "5.3.5",
   "title": "Tangent and Radial Lines of a Circle.",
-  "body": " Tangent and Radial Lines of a Circle   For this problem, we will consider the circle centered at the origin with radius . The equation defining this circle is which implicitly defines as a function of (except at ).   The Circle with Radius 5 Centered at the Origin    The circle with radius 5 centered at the origin with the segment from the origin to the point (3,4) shown.     radius=5  P=(3,4)  C=(0,0)    ${radius}  (${C[0]},${C[1]})  (${P[0]},${P[1]})  x^{2}+y^{2}=25          Verify that is on the circle.      Find the equation of the tangent line to the circle at the point .    .      Find the equation of the radial line to the point . That is, the line through the center, , and the point .    .      Explain how you can tell from the equations of the two lines (without graphing!) that they are perpendicular.    The product of the slopes is .      Repeat for an unspecified point on the circle.     The tangent line will have equation and the radial line will have equation .   "
+  "body": " Tangent and Radial Lines of a Circle   For this problem, we will consider the circle centered at the origin with radius . The equation defining this circle is which implicitly defines as a function of (except at ).   The Circle with Radius 5 Centered at the Origin    The circle with radius 5 centered at the origin with the segment from the origin to the point (3,4) shown.     radius=5  P=(3,4)  C=(0,0)    ${radius}  (${C[0]},${C[1]})  (${P[0]},${P[1]})  x^{2}+y^{2}=25          Verify that is on the circle.      Find the equation of the tangent line to the circle at the point .    .      Find the equation of the radial line to the point . That is, the line through the center, , and the point .    .      Explain how you can tell from the equations of the two lines (without graphing!) that they are perpendicular.    The product of the slopes is .      Repeat for an unspecified point on the circle.    The tangent line will have equation and the radial line will have equation .    "
 }
 ]
 
