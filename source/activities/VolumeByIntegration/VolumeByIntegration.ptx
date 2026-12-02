@@ -1,0 +1,296 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section xmlns:xi="http://www.w3.org/2001/XInclude">
+        <title>The Definite Integral</title>
+<subsection xml:id="introduction">
+  <title>Introduction</title>
+  <introduction>
+    <p>
+      The <em>definite integral</em> of a function <m>f</m> from
+      <m>a</m> to <m>b</m> is defined as a limit of Riemann sums:
+      <md>
+              \int_{a}^{b}{f(x)}{\di{x}}=\lim_{n\to\infty}\sum_{k=1}^{n}f\left( x_{k} \right)\Delta{}x
+      </md> where <m>\Delta{}x=\sfrac{(b-a)}{n}</m> and
+      <m>x_{k}=a+k\Delta{}x</m>.
+    </p>
+
+    <p>
+      For many functions, it is possible to use this definition
+      directly, as seen in .
+    </p>
+
+    <example>
+      <p>
+        We will calculate <m>    \int_{0}^{2}{3x^{2}}\di{x}</m> using the
+        limit defintion of the definite integral. Because
+        <m>  \int_{a}^{b}{f(x)}\di{x}=\lim_{n\to\infty}\sum_{k=1}^{n}f\left( x_{k} \right)\Delta{}x</m>
+        where <m>\Delta{}x=\sfrac{(b-a)}{n}</m> and
+        <m>x_{k}=a+k\Delta{}x</m>, using <m>a=0</m>, <m>b=2</m>, and
+        <m>f(x)=3x^{2}</m>, we have
+        <m>\Delta{}x=\sfrac{(2-0)}{n}=\sfrac{2}{n}</m> and
+        <m>x_{k}=0+k\Delta{}x</m>, so <md>
+          <mrow>\int_{0}^{2}{3x^{2}}\di{x}
+              &amp;=\lim_{n\to{}\infty}\sum_{k=1}^{n}3{\left(x_{k}\right)}^{2}\Delta{}x</mrow>
+          <mrow>&amp;=\lim_{n\to{}\infty}\sum_{k=1}^{n}3{\left(0+k\Delta{}x\right)}^{2}\Delta{}x</mrow>
+          <mrow>&amp;=\lim_{n\to{}\infty}\sum_{k=1}^{n}3{\left(\frac{2k}{n} \right)}^{2}\left( \frac{2}{n} \right)</mrow>
+          <mrow>%  &amp;=\lim_{n\to{}\infty}\sum_{k=1}^{n}\left(3{\left(\frac{2}{n}k\right)}^{2}\right)\frac{2}{n}</mrow>
+          <mrow>%  &amp;=\lim_{n\to{}\infty}\sum_{k=1}^{n}\left(3\frac{4}{n^{2}}{k}^{2}\right)\frac{2}{n}</mrow>
+          <mrow>&amp;=\lim_{n\to{}\infty}\sum_{k=1}^{n} \frac{24}{n^{3}}{k}^{2}</mrow>
+          <mrow>&amp;=\lim_{n\to{}\infty}\frac{24}{n^{3}}\sum_{k=1}^{n} {k}^{2}</mrow>
+          <mrow>&amp;=\lim_{n\to{}\infty}\frac{24}{n^{3}}\left( \frac{n(n+1)(2n+1)}{6} \right)</mrow>
+          <mrow>&amp;=\lim_{n\to{}\infty}\frac{24}{n^{3}}\left( \frac{2n^{3}+3n^{2}+n}{6} \right) </mrow>
+          <mrow>&amp;=\lim_{n\to{}\infty}8+\frac{12}{n}+\frac{4}{n^{2}}</mrow>
+          <mrow>&amp;=8,</mrow>
+        </md>
+      </p>
+    </example>
+
+    <p>
+      There is a lot of algebra in , including realizing that we
+      can treat the summation sign like parentheses around the sum and
+      factor out the common factor <m>\sfrac{24}{n^{3}}</m>, and knowing
+      the formula for <m>\sum_{k=1}^{n}k^{2}</m>, not to mention
+      evaluating the limit as <m>n\to\infty</m>.
+    </p>
+
+    <p>
+      The <em>Fundamental Theorem of Calculus</em> (FTC) gives us a
+      method of calculation that is often easier, although at the
+      expense of a jump up in abstraction.
+    </p>
+
+    <p>
+      The FTC is typically broken into two parts. Part<nbsp/>1 is often
+      called <em>The Construction Theorem</em>, and part<nbsp/>2 is
+      often called <em>The Evaluation Theorem</em>.
+    </p>
+
+  </introduction>
+  <subsubsection xml:id="the-fundamental-theorem-of-calculus-part-1">
+    <title>The Fundamental Theorem of Calculus, Part 1</title>
+
+    <p>
+      Recall that in a previous activity, we saw that for a continuous
+      function <m>g(t)</m>, we could define a function <m>F</m> in terms
+      of the definite integral, <md>
+        F(x)=\int_{2}^{x}{g(t)}\di{t},
+      </md> and with this definition, we saw that
+      <m>F'(x)=g(x)</m>. Furthermore, because of properties of the
+      definite integral, we saw that for any <m>a</m> and <m>b</m> (in
+      the interval <m>[0,16]</m>) <md>
+        <mrow>\int_{a}^{b}{g(t)}\di{t}
+          &amp;=\int_{a}^{2}{g(t)}\di{t} + \int_{2}^{b}{g(t)}\di{t}</mrow>
+        <mrow>&amp;=-1 \int_{2}^{a}{g(t)}\di{t} + \int_{2}^{b}{g(t)}\di{t}</mrow>
+        <mrow>&amp;= \int_{2}^{b}{g(t)}\di{t} - \int_{2}^{a}{g(t)}\di{t}</mrow>
+        <mrow>&amp;=F(b) - F(a).</mrow>
+      </md> More generally, we have the following theorem, which is also
+      sometimes called <em>the construction theorem</em>.
+    </p>
+
+    <theorem>
+      <p>
+        For any function <m>g</m> that is continuous on an interval
+        containing <m>a</m>, if we define the function <m>F</m> on this
+        interval by <md>
+            F(x)=\int_{a}^{x}{g(t)}\di{t},
+        </md> then <m>F</m> is (continuously)
+        differentiable on the interval, and <m>F'(x)=g(x)</m>.
+      </p>
+    </theorem>
+  </subsubsection>
+
+  <subsubsection xml:id="the-fundamental-theorem-of-calculus-part-2">
+    <title>The Fundamental Theorem of Calculus, Part 2</title>
+
+    <p>
+      Now, let <m>G(x)</m> be <em>any</em> function so that
+      <m>G'(x)=g(t)</m>. That means that <md>
+        <mrow>{\left( G(x)-F(x)\right)}^{'}
+          &amp;=G'(x) - F'(x)</mrow>
+        <mrow>&amp;=g(x)-g(x)</mrow>
+        <mrow>&amp;=0.</mrow>
+      </md> This means, graphically, that at every value of <m>x</m>,
+      the slopes of <m>G(x)</m> and <m>F(x)</m> are identical, so the
+      two functions can only differ by a vertical shift. In other words,
+      there must be some constant, call it <m>C</m>, so that
+      <md>
+        G(x) = F(x) + C.
+      </md> Because of this, we have <md>
+        <mrow>G(b)-G(a)
+          &amp;=\left( F(b)+C \right)-\left( F(a)+C \right)</mrow>
+        <mrow>&amp;=F(b)+C-F(a)-C</mrow>
+        <mrow>&amp;=F(b)-F(a)</mrow>
+        <mrow>&amp;=\int_{a}^{b}{g(t)}\di{t}.</mrow>
+      </md> This leads us to the following theorem, which is also
+      sometimes called the <em>evaluation theorem</em>.
+    </p>
+
+    <theorem>
+      <p>
+        For any function <m>g</m> that is continuous on an interval
+        containing <m>a</m> and <m>b</m>, if <m>G(x)</m> is any function
+        so that <m>G'(x)=g(x)</m> on the interval, then
+        <md>
+            \int_{a}^{b}{g(t)}\di{t}=G(b)-G(a).
+        </md>
+      </p>
+    </theorem>
+
+    <p>
+      We can now repeat using our new-found knowledge.
+    </p>
+
+    <example>
+      <p>
+        We will calculate <m>    \int_{0}^{2}{3x^{2}}\di{x}</m> using the
+        FTC.
+      </p>
+
+      <p>
+        We first let <m>G(x)=x^{3}+5</m>, and notice that
+        <m>G'(x)=3x^{2}</m>. Thus, by the FTC, Part<nbsp/>2, <md>
+          <mrow>\int_{0}^{2}{3x^{2}}\di{x}
+              &amp;=G(2)-G(0)</mrow>
+          <mrow>&amp;=\left( 2^{3}+5 \right)-\left( 0^{3}+5 \right)</mrow>
+          <mrow>&amp;=13-5</mrow>
+          <mrow>&amp;=8.</mrow>
+        </md>
+      </p>
+    </example>
+  </subsubsection>
+</subsection>
+
+<subsection xml:id="derivatives-and-anti-derivatives">
+  <title>Derivatives and Anti-Derivatives</title>
+
+  <p>
+    In order to use the evaluation theorem, given a function
+    <m>g(x)</m>, we need to be able to find a function <m>G(x)</m> so
+    that <m>G'(x)=g(x)</m>. We could say that we want to find an
+    <em>anti-derivative</em> for the function <m>g(x)</m>.
+  </p>
+
+  <p>
+    For any continuous function <m>g(x)</m>, the construction theorem
+    guarantees that an anti-derivative <m>G(x)</m> exists, but it
+    <em>does not</em> guarantee that we will be able to describe it in
+    terms of functions we already know. For example, the function
+    <m>g(x)=\nexp{-x^{2}}</m> is defined and continuous (differentiable,
+    in fact) for all real <m>x</m>. However, there is no anti-derivative
+    for <m>g(x)</m> that can be described with familiar functions.
+  </p>
+
+  <p>
+    Even if a function does not have a familiar anti-derivative, we want
+    to be able to discuss anti-derivatives easily, so it will be helpful
+    to have notation that indicates <q>anti-derivative of <m>g</m></q>.
+    Furthermore, as we aluded to before the statement of the evaluation
+    theorem, there are in fact <em>infinitely many</em> anti-derivatives
+    for any given function, each different from another by the addition
+    of a constant.
+  </p>
+
+  <p>
+    For example, for any constant <m>C</m>, the function
+    <m>F(x)=x^{3}+C</m> satisfies <m>F'(x)=3x^{2}</m>. Thus, we have a
+    family of functions, parametrized by <m>C</m>, <md>
+      \{\text{Anti-Derivatives for }3x^{2}\} =  \{x^{3}+C: C\in\R\}.
+    </md> This family of functions is called the
+    <em>indefinite integral</em> for <m>3x^{2}</m>. We usually omit the
+    curly braces and take as given the condition that <m>C</m> is any
+    real, and we write the indefinite integral as <md>
+      \int{3x^{2}}\di{x}=x^{3}+C.
+    </md>
+  </p>
+
+  <exercise>
+          <task><statement><p> Find the derivative of <m>x^{5}</m>.  </p></statement></task>
+  <task><statement><p> Find the indefinite integral of <m>5x^{4}</m>, <m>\int{5x^{4}}\di{x}</m>.  </p></statement></task>
+  <task><statement><p> Find the indefinite integral of <m>10 x^{4}</m>, <m>\int{10 x^{4}}\di{x}</m>.  </p></statement></task>
+  <task><statement><p> Find the indefinite integral of <m>3 x^{4}</m>, <m>\int{3 x^{4}}\di{x}</m>.  </p></statement></task>
+  <task><statement><p> Find the indefinite integral of <m>x^{4}</m>, <m>\int{ x^{4}}\di{x}</m>.  </p></statement></task>
+  <task><statement><p> Use the preceding work to find the <em>definite</em> integral <m>\displaystyle\int_{2}^{7}{5x^{4}}\di{x}</m>.  </p></statement></task>
+  <task><statement><p> Find the derivative of <m>\cos\left( 3x \right)</m>.  </p></statement></task>
+  <task><statement><p> Find the indefinite integral of <m>-3\sin\left( 3x \right)</m>.  </p></statement></task>
+  <task><statement><p> Find the indefinite integral of <m>3\sin\left( 3x \right)</m>.  </p></statement></task>
+  <task><statement><p> Find the indefinite integral of <m>\sin\left( 3x \right)</m>.  </p></statement></task>
+  </exercise>
+</subsection>
+
+<subsection xml:id="calculating-total-change-from-a-rate">
+  <title>Calculating Total Change from a Rate</title>
+
+  <p>
+    This is a problem adapted from a chatGPT generated problem.
+  </p>
+
+  <p>
+    The rate of water usage in a household on a typical day can be
+    modeled by the function
+    <m>R(t)=50+30\sin\left(\frac{\pi}{12}t\right)</m> liters per hour
+    (l/hr), where <m>t</m> is the time in hours, measured from midnight
+    (so, for example, <m>t=14</m> is 2<nbsp/>P.M.).
+  </p>
+
+  <p>
+    <ol>
+      <li>
+        <p>
+          At what time of day is water usage for the household the
+          highest?
+        </p>
+      </li>
+      <li>
+        <p>
+          At what time of day is water usage for the household the
+          lowest?
+        </p>
+      </li>
+      <li>
+        <p>
+          Determine the total amount of water used in the household
+          between<nbsp/>6<nbsp/>A.M. and<nbsp/>10<nbsp/>P.M. (thus, from
+          <m>t=6</m> until <m>t=22</m>).
+        </p>
+      </li>
+      <li>
+        <p>
+          The owners of this particular household want to set up a
+          system where water is passed through a filtration system and
+          stored in a tank. They want to set up the flow rate from their
+          water source through the filtration system so that it
+          processes at a constant rate.
+        </p>
+
+        <p>
+          At what rate should the water be processed so that the amount
+          processed in a day is equal to the total water usage for a
+          day?
+        </p>
+      </li>
+    </ol>
+  </p>
+</subsection>
+
+<subsection xml:id="calculating-volume-by-slicing">
+  <title>Calculating Volume by Slicing</title>
+
+  <p>
+    There is a fuel tank in the shape of a cylinder laid horizontally
+    (so the central axis of the cylinder is parallel to the ground). The
+    cylinder has a radius of 1<nbsp/>m and a length of 4<nbsp/>m.
+  </p>
+
+  <p>
+    Set up a definite integral for the volume of fuel in the tank when
+    it is 0.5<nbsp/>m deep.
+  </p>
+
+  <figure xml:id="fig_integrate_tank">
+    <caption>A Cylindrical Tank</caption>
+    <image width="75%">
+            <description><p>A cylindrical water tank with its axis horizontal, with length four meters and radius one meter. It is shown filled to a depth of zero point five meters.</p></description>
+            <xi:include href="./tank_integration_diagram.xml"/>
+    </image>
+  </figure>
+</subsection>
+</section>

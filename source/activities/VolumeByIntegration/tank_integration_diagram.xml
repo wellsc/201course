@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<prefigure xmlns="https://prefigure.org" label="prefig_integration_tank">
+<diagram dimensions="(600,600)" margins="5">
+  <definition>rad=1</definition>
+  <definition>l=4</definition>
+  <definition>f(x)=pow(pow(rad,2)-pow(x,2),0.5)</definition>
+  <definition>ang=pi/8</definition>
+  <definition>u=[cos(ang),sin(ang)]</definition>
+  <definition>v=[cos(ang+pi/2),sin(ang+pi/2)]</definition>
+  <definition>C0 = (0,0)</definition>
+  <definition>C1 = C0+l*u</definition>
+  <definition>t00=C0+rad*v</definition>
+  <definition>t01=C0-rad*v</definition>
+  <definition>t10=C1+rad*v</definition>
+  <definition>t11=C1-rad*v</definition>
+  <definition>dl=(-f(0.5),-0.5)</definition>
+  <definition>dr=(f(0.5),-0.5)</definition>
+  <definition>ul=(-f(0.5),-0.5)+l*u</definition>
+  <definition>ur=(f(0.5),-0.5)+l*u</definition>
+  <coordinates bbox="(-1,-2,5,4)">
+    <circle radius="rad" center="C0" />
+    <arc center="C1" 
+         radius="rad"
+         range="(ang-pi/2,ang+pi/2)"
+         degrees="no"
+         stroke="black"/>
+    <arc center="C1" 
+         radius="rad"
+         range="(ang+pi/2,ang+3*pi/2)"
+         degrees="no"
+         dash="4 4"
+         stroke="black"/>
+    <line endpoints="(t00,t10)" />
+    <line endpoints="(t01,t11)" alignment="s"><m>4\text{m}</m></line>
+    <line endpoints="(t00,C0)" >
+      <m>1\text{m}</m>
+    </line>
+    <line endpoints="(dl,ul)" dash="4 4" />
+    <line endpoints="(dl,dr)" dash="4 4" />
+    <line endpoints="(ul,ur)" dash="4 4" />
+    <line endpoints="(dr,ur)" dash="4 4" />
+    <line endpoints="(C0-(0,0.5),C0-(0,1))" arrows="2" >
+      <m>0.5\text{m}</m>
+    </line>
+    <point p="C0" fill="black"/>
+  </coordinates>
+</diagram>
+</prefigure>
