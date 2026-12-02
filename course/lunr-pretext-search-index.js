@@ -1936,6 +1936,96 @@ var ptx_lunr_docs = [
   "body": " Activity    Let's start by getting an upper and lower bound for the volume of the vase:     In this part we will obtain an upper limit for the volume of the vase.     Where is the radius of the vase largest?      What is the radius at this point?      If the vase were a cylinder with this radius, what would the volume of the cylinder be?       In this part we will obtain a lower limit for the volume of the vase.     Where is the radius of the vase smallest?      What is the radius at this point?      If the vase were a cylinder with this radius, what would the volume of the cylinder be?        Calculate the radius of the vase at (the base), , , and . Use the radius at as an estimate of the radius for the first two inches of height, the radius at as an estimate of the radius for the next two inches of height, and so on. Add up the volumes of these pieces to get an estimate of the volume of the vase.      Calculate the radius of the vase at (the top). Use the radius at as an estimate of the radius for the first two inches of height, the radius at as an estimate of the radius for the next two inches of height, and so on. Add up the volumes of these pieces to get an estimate of the volume of the vase. How does this volume compare to the volumes you found in ?      Decide how can we improve on our estimate of the volume of the vase and implement your plan.      How could we use a limit to calculate the volume of the vase exactly?    "
 },
 {
+  "id": "introduction",
+  "level": "1",
+  "url": "introduction.html",
+  "type": "Subsection",
+  "number": "3.27.1",
+  "title": "Introduction",
+  "body": " Introduction   The definite integral of a function from to is defined as a limit of Riemann sums: where and .  For many functions, it is possible to use this definition directly, as seen in .   We will calculate using the limit defintion of the definite integral. Because where and , using , , and , we have and , so    There is a lot of algebra in , including realizing that we can treat the summation sign like parentheses around the sum and factor out the common factor , and knowing the formula for , not to mention evaluating the limit as .  The Fundamental Theorem of Calculus (FTC) gives us a method of calculation that is often easier, although at the expense of a jump up in abstraction.  The FTC is typically broken into two parts. Part 1 is often called The Construction Theorem , and part 2 is often called The Evaluation Theorem .    The Fundamental Theorem of Calculus, Part 1  Recall that in a previous activity, we saw that for a continuous function , we could define a function in terms of the definite integral, and with this definition, we saw that . Furthermore, because of properties of the definite integral, we saw that for any and (in the interval ) More generally, we have the following theorem, which is also sometimes called the construction theorem .   For any function that is continuous on an interval containing , if we define the function on this interval by then is (continuously) differentiable on the interval, and .     The Fundamental Theorem of Calculus, Part 2  Now, let be any function so that . That means that This means, graphically, that at every value of , the slopes of and are identical, so the two functions can only differ by a vertical shift. In other words, there must be some constant, call it , so that Because of this, we have This leads us to the following theorem, which is also sometimes called the evaluation theorem .   For any function that is continuous on an interval containing and , if is any function so that on the interval, then    We can now repeat using our new-found knowledge.   We will calculate using the FTC.  We first let , and notice that . Thus, by the FTC, Part 2,     "
+},
+{
+  "id": "introduction-2-3",
+  "level": "2",
+  "url": "introduction.html#introduction-2-3",
+  "type": "Example",
+  "number": "61",
+  "title": "",
+  "body": " We will calculate using the limit defintion of the definite integral. Because where and , using , , and , we have and , so   "
+},
+{
+  "id": "the-fundamental-theorem-of-calculus-part-1-3",
+  "level": "2",
+  "url": "introduction.html#the-fundamental-theorem-of-calculus-part-1-3",
+  "type": "Theorem",
+  "number": "62",
+  "title": "",
+  "body": " For any function that is continuous on an interval containing , if we define the function on this interval by then is (continuously) differentiable on the interval, and .  "
+},
+{
+  "id": "the-fundamental-theorem-of-calculus-part-2-3",
+  "level": "2",
+  "url": "introduction.html#the-fundamental-theorem-of-calculus-part-2-3",
+  "type": "Theorem",
+  "number": "63",
+  "title": "",
+  "body": " For any function that is continuous on an interval containing and , if is any function so that on the interval, then   "
+},
+{
+  "id": "the-fundamental-theorem-of-calculus-part-2-5",
+  "level": "2",
+  "url": "introduction.html#the-fundamental-theorem-of-calculus-part-2-5",
+  "type": "Example",
+  "number": "64",
+  "title": "",
+  "body": " We will calculate using the FTC.  We first let , and notice that . Thus, by the FTC, Part 2,   "
+},
+{
+  "id": "derivatives-and-anti-derivatives",
+  "level": "1",
+  "url": "derivatives-and-anti-derivatives.html",
+  "type": "Subsection",
+  "number": "3.27.2",
+  "title": "Derivatives and Anti-Derivatives",
+  "body": " Derivatives and Anti-Derivatives  In order to use the evaluation theorem, given a function , we need to be able to find a function so that . We could say that we want to find an anti-derivative for the function .  For any continuous function , the construction theorem guarantees that an anti-derivative exists, but it does not guarantee that we will be able to describe it in terms of functions we already know. For example, the function is defined and continuous (differentiable, in fact) for all real . However, there is no anti-derivative for that can be described with familiar functions.  Even if a function does not have a familiar anti-derivative, we want to be able to discuss anti-derivatives easily, so it will be helpful to have notation that indicates anti-derivative of . Furthermore, as we aluded to before the statement of the evaluation theorem, there are in fact infinitely many anti-derivatives for any given function, each different from another by the addition of a constant.  For example, for any constant , the function satisfies . Thus, we have a family of functions, parametrized by , This family of functions is called the indefinite integral for . We usually omit the curly braces and take as given the condition that is any real, and we write the indefinite integral as    Find the derivative of .  Find the indefinite integral of , .  Find the indefinite integral of , .  Find the indefinite integral of , .  Find the indefinite integral of , .  Use the preceding work to find the definite integral .  Find the derivative of .  Find the indefinite integral of .  Find the indefinite integral of .  Find the indefinite integral of .   "
+},
+{
+  "id": "derivatives-and-anti-derivatives-6",
+  "level": "2",
+  "url": "derivatives-and-anti-derivatives.html#derivatives-and-anti-derivatives-6",
+  "type": "Checkpoint",
+  "number": "65",
+  "title": "",
+  "body": " Find the derivative of .  Find the indefinite integral of , .  Find the indefinite integral of , .  Find the indefinite integral of , .  Find the indefinite integral of , .  Use the preceding work to find the definite integral .  Find the derivative of .  Find the indefinite integral of .  Find the indefinite integral of .  Find the indefinite integral of .  "
+},
+{
+  "id": "calculating-total-change-from-a-rate",
+  "level": "1",
+  "url": "calculating-total-change-from-a-rate.html",
+  "type": "Subsection",
+  "number": "3.27.3",
+  "title": "Calculating Total Change from a Rate",
+  "body": " Calculating Total Change from a Rate  This is a problem adapted from a chatGPT generated problem.  The rate of water usage in a household on a typical day can be modeled by the function liters per hour (l\/hr), where is the time in hours, measured from midnight (so, for example, is 2 P.M.).     At what time of day is water usage for the household the highest?    At what time of day is water usage for the household the lowest?    Determine the total amount of water used in the household between 6 A.M. and 10 P.M. (thus, from until ).    The owners of this particular household want to set up a system where water is passed through a filtration system and stored in a tank. They want to set up the flow rate from their water source through the filtration system so that it processes at a constant rate.  At what rate should the water be processed so that the amount processed in a day is equal to the total water usage for a day?     "
+},
+{
+  "id": "calculating-volume-by-slicing",
+  "level": "1",
+  "url": "calculating-volume-by-slicing.html",
+  "type": "Subsection",
+  "number": "3.27.4",
+  "title": "Calculating Volume by Slicing",
+  "body": " Calculating Volume by Slicing  There is a fuel tank in the shape of a cylinder laid horizontally (so the central axis of the cylinder is parallel to the ground). The cylinder has a radius of 1 m and a length of 4 m.  Set up a definite integral for the volume of fuel in the tank when it is 0.5 m deep.   A Cylindrical Tank   A cylindrical water tank with its axis horizontal, with length four meters and radius one meter. It is shown filled to a depth of zero point five meters.    rad=1  l=4  f(x)=pow(pow(rad,2)-pow(x,2),0.5)  ang=pi\/8  u=[cos(ang),sin(ang)]  v=[cos(ang+pi\/2),sin(ang+pi\/2)]  C0 = (0,0)  C1 = C0+l*u  t00=C0+rad*v  t01=C0-rad*v  t10=C1+rad*v  t11=C1-rad*v  dl=(-f(0.5),-0.5)  dr=(f(0.5),-0.5)  ul=(-f(0.5),-0.5)+l*u  ur=(f(0.5),-0.5)+l*u       4\\text{m}   1\\text{m}        0.5\\text{m}         "
+},
+{
+  "id": "fig_integrate_tank",
+  "level": "2",
+  "url": "calculating-volume-by-slicing.html#fig_integrate_tank",
+  "type": "Figure",
+  "number": "66",
+  "title": "",
+  "body": " A Cylindrical Tank   A cylindrical water tank with its axis horizontal, with length four meters and radius one meter. It is shown filled to a depth of zero point five meters.    rad=1  l=4  f(x)=pow(pow(rad,2)-pow(x,2),0.5)  ang=pi\/8  u=[cos(ang),sin(ang)]  v=[cos(ang+pi\/2),sin(ang+pi\/2)]  C0 = (0,0)  C1 = C0+l*u  t00=C0+rad*v  t01=C0-rad*v  t10=C1+rad*v  t11=C1-rad*v  dl=(-f(0.5),-0.5)  dr=(f(0.5),-0.5)  ul=(-f(0.5),-0.5)+l*u  ur=(f(0.5),-0.5)+l*u       4\\text{m}   1\\text{m}        0.5\\text{m}        "
+},
+{
   "id": "handouts-2",
   "level": "1",
   "url": "handouts-2.html",
@@ -1958,7 +2048,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "handouts-3.html#example_deriv_const_four",
   "type": "Example",
-  "number": "61",
+  "number": "67",
   "title": "",
   "body": "  Let . That is, no matter what value of we input into , the output will be . Then the derivative of is given by For every value of , . One way to think about this is that in the limit , the numerator is  , while the denominator is approaching  . This means that the expression is identical with except when . Thus,    "
 },
@@ -1976,7 +2066,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "handouts-3.html#thm_derivs_of_constants",
   "type": "Theorem",
-  "number": "62",
+  "number": "68",
   "title": "Derivatives of Constant Functions.",
   "body": " Derivatives of Constant Functions   For any constant value , if (for all values of ), then .    The proof is identical to with replaced by .   "
 },
@@ -1985,7 +2075,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "handouts-3.html#thm_derivs_powers_of_x",
   "type": "Theorem",
-  "number": "63",
+  "number": "69",
   "title": "Derivatives of Powers of <span class=\"process-math\">\\(x\\)<\/span>.",
   "body": " Derivatives of Powers of   For any non-zero real number , if , then .    We will examine three cases: when is a positive rational number, when is a negative rational number, and when is irrational.   Positive Rational  Let where is positive and rational, then there are positive integers, and so that , and thus . Then     Negative Rational  Let where is negative and rational, then there are positive integers, and so that , and thus . Then   At this point, our limit is the same as in the positive rational case except for the factor , and so making the same algebraic manipulations, we have     Irrational  We now examine the case where is not rational. We cannot calculate this derivative directly, but have to use the fact that the rational numbers are dense in the real numbers. Essentially, this means that there must be a sequence or rational numbers, so that .  We can then define function , and note that , and by continuity,     "
 },
@@ -1994,7 +2084,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "handouts-3.html#thm_deriv_sums_and_constant_multiples",
   "type": "Theorem",
-  "number": "64",
+  "number": "70",
   "title": "Sums and Constant Multiples of Derivatives.",
   "body": " Sums and Constant Multiples of Derivatives   Let and be any functions that have derivatives on a shared domain, and let and be any (constant) real numbers. Then    "
 },
@@ -2003,7 +2093,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "handouts-3.html#handouts-3-8",
   "type": "Checkpoint",
-  "number": "65",
+  "number": "71",
   "title": "",
   "body": "  Find the derivative of .     .   "
 },
@@ -2021,7 +2111,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "deriv_basic.html#deriv_basic-2",
   "type": "Theorem",
-  "number": "66",
+  "number": "72",
   "title": "Constant Functions.",
   "body": " Constant Functions   For any constant, ,   "
 },
@@ -2030,7 +2120,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "deriv_basic.html#deriv_basic-3",
   "type": "Theorem",
-  "number": "67",
+  "number": "73",
   "title": "Power Functions.",
   "body": " Power Functions   For any constant, ,    "
 },
@@ -2039,7 +2129,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "deriv_basic.html#deriv_basic-4",
   "type": "Theorem",
-  "number": "68",
+  "number": "74",
   "title": "Sine.",
   "body": " Sine       "
 },
@@ -2048,7 +2138,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "deriv_basic.html#deriv_basic-5",
   "type": "Theorem",
-  "number": "69",
+  "number": "75",
   "title": "Cosine.",
   "body": " Cosine       "
 },
@@ -2057,7 +2147,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "deriv_basic.html#deriv_basic-6",
   "type": "Theorem",
-  "number": "70",
+  "number": "76",
   "title": "Natural Exponential.",
   "body": " Natural Exponential       "
 },
@@ -2075,7 +2165,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "deriv_combinations.html#deriv_combinations-2",
   "type": "Theorem",
-  "number": "71",
+  "number": "77",
   "title": "Constant Multiple.",
   "body": " Constant Multiple   For any constant and any differentiable function ,    "
 },
@@ -2084,7 +2174,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "deriv_combinations.html#deriv_combinations-3",
   "type": "Theorem",
-  "number": "72",
+  "number": "78",
   "title": "Sums and Differences.",
   "body": " Sums and Differences   For any differentiable functions and ,   "
 },
@@ -2093,7 +2183,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "deriv_combinations.html#deriv_combinations-4",
   "type": "Theorem",
-  "number": "73",
+  "number": "79",
   "title": "Products.",
   "body": " Products   For any differentiable functions and ,    "
 },
@@ -2102,7 +2192,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "deriv_combinations.html#deriv_combinations-5",
   "type": "Theorem",
-  "number": "74",
+  "number": "80",
   "title": "Quotients.",
   "body": " Quotients   For any differentiable functions and , for any where ,   "
 },
@@ -2111,7 +2201,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "deriv_combinations.html#deriv_combinations-6",
   "type": "Theorem",
-  "number": "75",
+  "number": "81",
   "title": "Compositions.",
   "body": " Compositions   For any differentiable functions and ,    "
 },
@@ -2138,7 +2228,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "deriv_shortcuts-5.html#deriv_shortcuts-5-2",
   "type": "Example",
-  "number": "76",
+  "number": "82",
   "title": "The Derivative of <span class=\"process-math\">\\(\\tan(x)\\)<\/span>.",
   "body": " The Derivative of   Let consider . Then    "
 },
@@ -2147,7 +2237,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "deriv_shortcuts-5.html#deriv_shortcuts-5-3",
   "type": "Example",
-  "number": "77",
+  "number": "83",
   "title": "The Derivative of <span class=\"process-math\">\\(\\sec(x)\\)<\/span>.",
   "body": " The Derivative of   Let . Then    "
 },
