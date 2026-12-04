@@ -1,7 +1,229 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<worksheet xmlns:xi="http://www.w3.org/2001/XInclude">
+<section xmlns:xi="http://www.w3.org/2001/XInclude">
 <title>Function Families</title>
-  <page>
-  </page>
-</worksheet>
+          <p>
+                  In many applications, we encounter functions that fit certain patterns, which we call <term>families</term> of functions. For example, for any positive constants <m>a</m> and <m>k</m>, we can define the function <m>f(x)=a x^{2}\nexp{-kx}</m>. Here, <m>a</m> and <m>k</m> are <term>parameters</term>, and so we say that the set of all such functions is a <term>two-parameter</term> family of functions,
+                  <md>\mathcal{F}=\left\{f(x)=a x^{2}\nexp{-kx}: a\gt 0, k\gt 0\right\}.</md>
+          </p>
+          <p>
+                          In this activity, we will use calculus to identify features of som families of functions, and organize our results using <term>sign charts</term>.
+          </p>
+          <example>
+                  <statement>
+                          <p>
+                                  We will analyze the two-parameter function family
+                  <md>\mathcal{F}=\left\{f(x)=a x^{2}\nexp{-kx}: a\gt 0, k\gt 0\right\}</md>
+                          by analyzing a <term>generic example</term> function, finding where it is increasing versus decreasing, concave up versus concave down, where it has maxima or minima, and what its end behavior is. We will use that information to sketch a graph, and then find appropriate parameters so that <m>f(x)</m> has a local maximum at <m>(5,25)</m>.
+                  </p>
+                  <p>
+                  Thus, let <m>f(x)=a x^{2}\nexp{-kx}</m> where <m>a</m> and <m>k</m> are positive constants.
+                          </p>
+                          <p>
+                                  Calculating the derivative of <m>f</m>, we have
+                                  <md>
+                                          <mrow>
+                                                          f'(x)
+                                                          &amp;=a\left((2x)\nexp{-kx}+x^{2}(\nexp{-kx}\cdot -k_)\right)
+                                          </mrow>
+                                          <mrow>
+                                                          &amp;=a\nexp{-kx}x\left(2-kx\right).
+                                          </mrow>
+                                  </md>
+                                          The derivative is defined for all real numbers, so to find critical numbers, we only need to find where <m>f'(x)=0</m>. We know that <m>a\gt 0</m>, and for all real <m>x</m>, <m>\nexp{-kx}\gt 0</m>, so in order to have <m>f'(x)=0</m>, we must have <m>x=0</m> or <m>2-kx=0</m>. Thus, the critical numbers are <m>x=0</m> and <m>x=2/k</m>.
+
+                          </p>
+                          <p>
+                                          To make analysis of the derivative easier, we will factor out <m>-k</m> and rewrite it as <m>f'(x)=-ak\nexp{-kx}x(x-2/k)</m>. We will now create a sign chart, dividing the real number at each of the critical numbers. Thus, we have the regions <m>x\lt 0</m>, <m>0\lt x\lt 2/k</m>, and <m>2/k\lt x</m>. We analyze the sign of each of the factors of <m>f'(x)</m> in each region.
+                          </p>
+                          <table>
+                                  <title>Sign Chart for <m>f'(x)</m></title>
+                                  <tabular>
+                                          <col halign="center"  /> <col halign="center" /> <col halign="center" /> <col halign="center" />
+                                          <row bottom="minor"><cell/><cell><m>x\lt 0</m></cell><cell><m>0\lt x\lt \frac{2}{k}</m></cell><cell><m>\frac{2}{k}\lt x</m></cell></row>
+                                          <row><cell><m>-ak\nexp{-kx}</m></cell><cell><m>-</m></cell><cell><m>-</m></cell><cell><m>-</m></cell></row>
+                                          <row><cell><m>x</m></cell><cell><m>-</m></cell><cell><m>+</m></cell><cell><m>+</m></cell></row>
+                                          <row bottom="minor" ><cell><m>x-\frac{2}{k}</m></cell><cell><m>-</m></cell><cell><m>-</m></cell><cell><m>+</m></cell></row>
+                                          <row ><cell><m>f'(x)</m></cell><cell><m>-</m></cell><cell><m>+</m></cell><cell><m>-</m></cell></row>
+                                  </tabular>
+                          </table>
+                          <p>
+                                          From the sign chart, we see that <m>f'(x)\lt 0</m> for <m>x\lt 0</m>, <m>f'(x)\gt 0</m> for <m>0\lt x \lt 2/k</m>, and <m>f'(x)\lt 0</m> for <m>x\gt 2/k</m>. Thus, <m>f(x)</m> is decreasing until <m>x=0</m>, then increasing until <m>x=2/k</m>, and decreasing again after <m>x=2/k</m>, which means that <m>f(x)</m> has a local minimum at <m>x=0</m> and a local maximum at <m>x=2/k</m>.
+                          </p>
+                          <p>
+                                  Evaluating <m>f(x)</m> for each of the critical numbers, we see 
+                                  <md>
+                                          <mrow>
+                                                  f(0)&amp;=a\cdot 0^{2}\nexp{-k\cdot 0}
+                                                          &amp;
+                                                  f\left(\frac{2}{k}\right)&amp;=a \left(\frac{2}{k}\right)^{2}\nexp{-k\left(\frac{2}{k}\right)}
+                                          </mrow>
+                                          <mrow>
+                                                  &amp;=0
+                                                  &amp;
+                                                  &amp;= \frac{4a}{k^{2}}\nexp{-2}
+                                          </mrow>
+                                          <mrow>
+                                                  &amp;
+                                                  &amp;
+                                                  &amp;= \frac{4a}{k^{2}\nexp{2}}.
+                                          </mrow>
+                                  </md>
+                          </p>
+                          <p>
+                                          To determine concavity, we need to find the second derivative of <m>f</m>,
+                                          <md>
+                                                  <mrow>
+                                                          f''(x)
+                                                          &amp;=\left(2 a x \nexp{-k x}-a k x^2 \nexp{-k x}\right)'
+                                                  </mrow>
+                                                  <mrow>
+                                                                  &amp;=2a\left(x\nexp{-k x}\right)'-k\left(ax^{2}\nexp{-k x}\right)'
+                                                  </mrow>
+                                                  <mrow>
+                                                                  &amp;=2a\left(\nexp{-k x}+x\nexp{-k x}(-k)\right)-k\left(2 a x \nexp{-k x}-a k x^2 \nexp{-k x}\right)
+                                                  </mrow>
+                                                  <mrow>
+                                                                  &amp;=2 a \nexp{-k x}-4 a k x \nexp{-k x}+a k^2 x^2 \nexp{-k x}
+                                                  </mrow>
+                                                  <mrow>
+                                                                  &amp;=a \nexp{-k x}\left(2-4 k x + k^2 x^2\right)
+                                                  </mrow>
+                                                  <mrow>
+                                                                  &amp;=a \nexp{-k x}\left(k^2 x^2-4 k x + 2\right)
+                                                  </mrow>
+                                          </md>
+                          </p>
+                          <p>
+                                  We see that <m>f''(x)</m> is defined for all real <m>x</m>, and so the only way for the sign of <m>f''(x)</m> to change (and thus for <m>f</m> to change concavity) is to have <m>f''(x)=0</m>. This can only happen when <m>\left(k^2 x^2-4 k x + 2\right)=0</m>. Using the quadratic formula, we find <m>f''(x)=0</m> when <m>x=\frac{2+\sqrt{2}}{k}</m> when <m>x=\frac{2-\sqrt{2}}{k}</m>. Applying the root-factor theorem, being careful of factoring, we find
+                                  <md>f''(x)=ak^{2}\nexp{-kx}\left(x-\frac{2-\sqrt{2}}{k}\right)\left(x-\frac{2+\sqrt{2}}{k}\right)</md>. We can now build a sign chart for <m>f''(x)</m>.
+                          </p>
+                          <table>
+                                  <title>Sign Chart for <m>f''(x)</m></title>
+                                  <tabular>
+                                          <col halign="center"  /> <col halign="center" /> <col halign="center" /> <col halign="center" />
+                                          <row bottom="minor"><cell/><cell><m>x\lt\frac{2-\sqrt{2}}{k} </m></cell><cell><m>\frac{2-\sqrt{2}}{k}\lt x\lt \frac{2+\sqrt{2}}{k}</m></cell><cell><m>\frac{2+\sqrt{2}}{k}\lt x</m></cell></row>
+                                          <row><cell><m>ak^{2}\nexp{-kx}</m></cell><cell><m>+</m></cell><cell><m>+</m></cell><cell><m>+</m></cell></row>
+                                          <row><cell><m>x-\frac{2-\sqrt{2}}{k}</m></cell><cell><m>-</m></cell><cell><m>+</m></cell><cell><m>+</m></cell></row>
+                                          <row bottom="minor" ><cell><m>x-\frac{2+\sqrt{2}}{k}</m></cell><cell><m>-</m></cell><cell><m>-</m></cell><cell><m>+</m></cell></row>
+                                          <row ><cell><m>f''(x)</m></cell><cell><m>+</m></cell><cell><m>-</m></cell><cell><m>+</m></cell></row>
+                                  </tabular>
+                          </table>
+                          <p>
+                                  Thus, <m>f</m> is concave up to the left of <m>x=\frac{2-\sqrt{2}}{k}</m> and to the right of <m>x=\frac{2+\sqrt{2}}{k}</m>, and concave down in between. Combining this sign chart with the sign chart for <m>f'(x)</m> and noting that <m>0 \lt \frac{2-\sqrt{2}}{k}\lt \frac{2}{k}\lt \frac{2+\sqrt{2}}{k}</m>, we have that <m>f</m> is
+                                  <ul>
+                                          <li>
+                                                  <p>
+                                                                  decreasing and concave up for <m>x\lt 0</m>;
+                                                  </p>
+                                          </li>
+                                          <li>
+                                                  <p>
+                                                                  increasing and concave up for <m>0\lt x\lt \frac{2-\sqrt{2}}{k}</m>;
+                                                  </p>
+                                          </li>
+                                          <li>
+                                                  <p>
+                                                                  increasing and concave down for <m>\frac{2-\sqrt{2}}{k}\lt x\lt \frac{2}{k}</m>;
+                                                  </p>
+                                          </li>
+                                          <li>
+                                                  <p>
+                                                                  decreasing and concave down for <m>\frac{2}{k}\lt x\lt \frac{2+\sqrt{2}}{k}</m>; and
+                                                  </p>
+                                          </li>
+                                          <li>
+                                                  <p>
+                                                          decreasing and concave up for <m>\frac{2+\sqrt{2}}{k}\lt x</m>.
+                                                  </p>
+                                          </li>
+                                  </ul>
+                          </p>
+                          <p>
+                                          Our last task before finding parameters is to analyze the end behavior of <m>f(x)</m>. That is, to evaluate <m>\lim\limits_{x\to \infty}f(x)</m> and <m>\lim\limits_{x\to -\infty}f(x)</m>. We have
+                                          <md>
+                                                  <mrow>
+                                                          \lim_{x\to -\infty}f(x)
+                                                          &amp;=
+                                                          \lim_{x\to -\infty}ax^{2}\nexp{-kx}
+                                                  </mrow>
+                                                  <mrow>
+                                                          &amp;= \infty
+                                                  </mrow>
+                                          </md>
+                                                  because both <m>x^{2}</m> and <m>\nexp{-kx}</m> grow without bound as <m>x</m> becomes more and more negative without bound.
+                          </p>
+                          <p>
+                                          On the other hand, as <m>x\to \infty</m>, <m>x^{2}\to\infty</m> and <m>\nexp{-kx}\to 0</m>. This is an indeterminate form. Thus, we will rewrite and apply l'Hopital's rule:
+                                          <md>
+                                                  <mrow>
+                                                          \lim_{x\to \infty}f(x)
+                                                          &amp;=
+                                                          \lim_{x\to \infty}ax^{2}\nexp{-kx}
+                                                  </mrow>
+                                                  <mrow>
+                                                          &amp;= 
+                                                          a\lim_{x\to \infty}\frac{x^{2}}{\nexp{kx}}
+                                                  </mrow>
+                                                  <mrow>
+                                                          &amp;= 
+                                                          a\lim_{x\to \infty}\frac{2x}{k\nexp{kx}}
+                                                  </mrow>
+                                                  <mrow>
+                                                          &amp;= 
+                                                          \frac{2a}{k}\lim_{x\to \infty}\frac{x}{\nexp{kx}}
+                                                  </mrow>
+                                                  <mrow>
+                                                          &amp;= 
+                                                          \frac{2a}{k}\lim_{x\to \infty}\frac{1}{k\nexp{kx}}
+                                                  </mrow>
+                                                  <mrow>
+                                                          &amp;= 
+                                                          \frac{2a}{k^{2}}\lim_{x\to \infty}\nexp{-kx}
+                                                  </mrow>
+                                                  <mrow>
+                                                          &amp;= 
+                                                          0.
+                                                  </mrow>
+                                          </md>
+                                          We now include a sketch, in <xref ref="func_fam_example"/>, of <m>f(x)</m> incorporating all the features we have found.
+                          </p>
+                          <figure xml:id="func_fam_example" >
+                                  <caption>A Sketch of <m>f(x)=ax^{2}\nexp{-kx}</m></caption>
+                                  <image width="75%">
+                                          <description><p>A graph of a representative member of a family of functions</p></description>
+                                          <xi:include href="./axebxExample.xml"/>
+                                  </image>
+                          </figure>
+                          <p>
+                                          Now we will choose parameter so that <m>f(x)</m> has a maximum at <m>(5,25)</m>.
+                                  </p>
+                                  <p>
+                                          First, we know that the only relative maximum for <m>f</m> occurs at <m>x=2/k</m>, so we must have <m>2/k=5</m>, which means that <m>k=2/5=0.4</m>. Including this in our function, we have
+                                          <md>f(x)=ax^{2}\nexp{-0.4x}.</md>
+                                          and
+                                          <md>
+                                                  <mrow>
+                                                          f\left(5\right)
+                                                          &amp;=a\left(5\right)^{2}\nexp{-0.4\left(5\right)}
+                                                  </mrow>
+                                                  <mrow>
+                                                          &amp;=25a\nexp{-2}
+                                                  </mrow>
+                                                  <mrow>
+                                                                  &amp;=\frac{25a}{\nexp{2}}.
+                                                  </mrow>
+                                          </md>
+                                                  Since we want the function value at the maximum to be <m>25</m>, we must have <m>\frac{25a}{\nexp{2}}=25</m>, and so we have <m>a=\nexp{2}</m>, making our function
+                                          <md>f(x)=\nexp{2}x^{2}\nexp{-0.4x}.</md>
+                                  </p>
+                  </statement>
+          </example>
+          <exercise>
+                  <statement>
+                          <p>
+                                          Analyze the two-parameter family of functions <m>f(x)=ax\nexp{-kx}</m> where <m>a</m> and <m>k</m> are positive real numbers, and choose parameters so that <m>f(x)</m> has a maximum at <m>(10,20)</m>.
+                          </p>
+                  </statement>
+          </exercise>
+</section>

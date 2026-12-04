@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<prefigure xmlns='https://prefigure.org' label='prefig_axebxExample'>
+<diagram dimensions="(800,600)" margins="20">
+  
+  <definition>k=1/10</definition>
+  <definition>a=3</definition>
+  <definition>f(x)=a*exp(-k*x)*x^(2)</definition>
+  
+  <definition>cr=2/k</definition>
+  <definition>li=(2-sqrt(2))/k</definition>
+  <definition>ri=(2+sqrt(2))/k</definition>
+  <coordinates bbox="(-1/k,-4,8/k,1.1*4*a/k^2*exp(-2))">
+    <axes xlabel="x" ylabel="y" decorations="no"/>
+    <graph function="f" arrows="2" domain="(-0.55*1/k,8/k)"/>
+    <line endpoints="((cr,f(cr)),(cr,0))" dash="4 4" />
+    <line endpoints="((li,f(li)),(li,0))" dash="4 4" />
+    <line endpoints="((ri,f(ri)),(ri,0))" dash="4 4" />
+    <point p="(cr,0)" size="0" alignment="s"><m>\frac{2}{k}</m></point>
+    <point p="(li,0)" size="0" alignment="s"><m>\frac{2-\sqrt{2}}{k}</m></point>
+    <point p="(ri,0)" size="0" alignment="s"><m>\frac{2+\sqrt{2}}{k}</m></point>
+    <!--
+    <point p="(cr,f(cr))"  
+           clear-background="yes">
+           <m>(\frac{2}{k},\frac{4a}{k^{2}\mathrm{e}^{2}})</m>
+    </point>
+    -->
+  </coordinates>
+</diagram>
+</prefigure>
