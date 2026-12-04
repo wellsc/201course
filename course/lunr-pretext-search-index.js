@@ -2026,6 +2026,42 @@ var ptx_lunr_docs = [
   "body": " A Cylindrical Tank   A cylindrical water tank with its axis horizontal, with length four meters and radius one meter. It is shown filled to a depth of zero point five meters.    rad=1  l=4  f(x)=pow(pow(rad,2)-pow(x,2),0.5)  ang=pi\/8  u=[cos(ang),sin(ang)]  v=[cos(ang+pi\/2),sin(ang+pi\/2)]  C0 = (0,0)  C1 = C0+l*u  t00=C0+rad*v  t01=C0-rad*v  t10=C1+rad*v  t11=C1-rad*v  dl=(-f(0.5),-0.5)  dr=(f(0.5),-0.5)  ul=(-f(0.5),-0.5)+l*u  ur=(f(0.5),-0.5)+l*u       4\\text{m}   1\\text{m}        0.5\\text{m}        "
 },
 {
+  "id": "activities-30",
+  "level": "1",
+  "url": "activities-30.html",
+  "type": "Section",
+  "number": "3.28",
+  "title": "Function Families",
+  "body": " Function Families  In many applications, we encounter functions that fit certain patterns, which we call families of functions. For example, for any positive constants and , we can define the function . Here, and are parameters , and so we say that the set of all such functions is a two parameter family of functions,   In this activity, we will use calculus to identify features of som families of functions, and organize our results using sign charts .    We will analyze the two-parameter function family by analyzing a generic example function, finding where it is increasing versus decreasing, concave up versus concave down, where it has maxima or minima, and what its end behavior is. We will use that information to sketch a graph, and then find appropriate parameters so that has a local maximum at .  Thus, let where and are positive constants.  Calculating the derivative of , we have The derivative is defined for all real numbers, so to find critical numbers, we only need to find where . We know that , and for all real , , so in order to have , we must have or . Thus, the critical numbers are and .  To make analysis of the derivative easier, we will factor out and rewrite it as . We will now create a sign chart, dividing the real number at each of the critical numbers. Thus, we have the regions , , and . We analyze the sign of each of the factors of in each region.   Sign Chart for          From the sign chart, we see that for , for , and for . Thus, is decreasing until , then increasing until , and decreasing again after , which means that has a local minimum at and a local maximum at .    "
+},
+{
+  "id": "activities-30-2",
+  "level": "2",
+  "url": "activities-30.html#activities-30-2",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "families parameters two parameter "
+},
+{
+  "id": "activities-30-3",
+  "level": "2",
+  "url": "activities-30.html#activities-30-3",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "sign charts "
+},
+{
+  "id": "activities-30-4",
+  "level": "2",
+  "url": "activities-30.html#activities-30-4",
+  "type": "Example",
+  "number": "67",
+  "title": "",
+  "body": "  We will analyze the two-parameter function family by analyzing a generic example function, finding where it is increasing versus decreasing, concave up versus concave down, where it has maxima or minima, and what its end behavior is. We will use that information to sketch a graph, and then find appropriate parameters so that has a local maximum at .  Thus, let where and are positive constants.  Calculating the derivative of , we have The derivative is defined for all real numbers, so to find critical numbers, we only need to find where . We know that , and for all real , , so in order to have , we must have or . Thus, the critical numbers are and .  To make analysis of the derivative easier, we will factor out and rewrite it as . We will now create a sign chart, dividing the real number at each of the critical numbers. Thus, we have the regions , , and . We analyze the sign of each of the factors of in each region.   Sign Chart for          From the sign chart, we see that for , for , and for . Thus, is decreasing until , then increasing until , and decreasing again after , which means that has a local minimum at and a local maximum at .   "
+},
+{
   "id": "handouts-2",
   "level": "1",
   "url": "handouts-2.html",
@@ -2048,7 +2084,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "handouts-3.html#example_deriv_const_four",
   "type": "Example",
-  "number": "67",
+  "number": "69",
   "title": "",
   "body": "  Let . That is, no matter what value of we input into , the output will be . Then the derivative of is given by For every value of , . One way to think about this is that in the limit , the numerator is  , while the denominator is approaching  . This means that the expression is identical with except when . Thus,    "
 },
@@ -2066,7 +2102,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "handouts-3.html#thm_derivs_of_constants",
   "type": "Theorem",
-  "number": "68",
+  "number": "70",
   "title": "Derivatives of Constant Functions.",
   "body": " Derivatives of Constant Functions   For any constant value , if (for all values of ), then .    The proof is identical to with replaced by .   "
 },
@@ -2075,7 +2111,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "handouts-3.html#thm_derivs_powers_of_x",
   "type": "Theorem",
-  "number": "69",
+  "number": "71",
   "title": "Derivatives of Powers of <span class=\"process-math\">\\(x\\)<\/span>.",
   "body": " Derivatives of Powers of   For any non-zero real number , if , then .    We will examine three cases: when is a positive rational number, when is a negative rational number, and when is irrational.   Positive Rational  Let where is positive and rational, then there are positive integers, and so that , and thus . Then     Negative Rational  Let where is negative and rational, then there are positive integers, and so that , and thus . Then   At this point, our limit is the same as in the positive rational case except for the factor , and so making the same algebraic manipulations, we have     Irrational  We now examine the case where is not rational. We cannot calculate this derivative directly, but have to use the fact that the rational numbers are dense in the real numbers. Essentially, this means that there must be a sequence or rational numbers, so that .  We can then define function , and note that , and by continuity,     "
 },
@@ -2084,7 +2120,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "handouts-3.html#thm_deriv_sums_and_constant_multiples",
   "type": "Theorem",
-  "number": "70",
+  "number": "72",
   "title": "Sums and Constant Multiples of Derivatives.",
   "body": " Sums and Constant Multiples of Derivatives   Let and be any functions that have derivatives on a shared domain, and let and be any (constant) real numbers. Then    "
 },
@@ -2093,7 +2129,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "handouts-3.html#handouts-3-8",
   "type": "Checkpoint",
-  "number": "71",
+  "number": "73",
   "title": "",
   "body": "  Find the derivative of .     .   "
 },
@@ -2111,7 +2147,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "deriv_basic.html#deriv_basic-2",
   "type": "Theorem",
-  "number": "72",
+  "number": "74",
   "title": "Constant Functions.",
   "body": " Constant Functions   For any constant, ,   "
 },
@@ -2120,7 +2156,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "deriv_basic.html#deriv_basic-3",
   "type": "Theorem",
-  "number": "73",
+  "number": "75",
   "title": "Power Functions.",
   "body": " Power Functions   For any constant, ,    "
 },
@@ -2129,7 +2165,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "deriv_basic.html#deriv_basic-4",
   "type": "Theorem",
-  "number": "74",
+  "number": "76",
   "title": "Sine.",
   "body": " Sine       "
 },
@@ -2138,7 +2174,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "deriv_basic.html#deriv_basic-5",
   "type": "Theorem",
-  "number": "75",
+  "number": "77",
   "title": "Cosine.",
   "body": " Cosine       "
 },
@@ -2147,7 +2183,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "deriv_basic.html#deriv_basic-6",
   "type": "Theorem",
-  "number": "76",
+  "number": "78",
   "title": "Natural Exponential.",
   "body": " Natural Exponential       "
 },
@@ -2165,7 +2201,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "deriv_combinations.html#deriv_combinations-2",
   "type": "Theorem",
-  "number": "77",
+  "number": "79",
   "title": "Constant Multiple.",
   "body": " Constant Multiple   For any constant and any differentiable function ,    "
 },
@@ -2174,7 +2210,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "deriv_combinations.html#deriv_combinations-3",
   "type": "Theorem",
-  "number": "78",
+  "number": "80",
   "title": "Sums and Differences.",
   "body": " Sums and Differences   For any differentiable functions and ,   "
 },
@@ -2183,7 +2219,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "deriv_combinations.html#deriv_combinations-4",
   "type": "Theorem",
-  "number": "79",
+  "number": "81",
   "title": "Products.",
   "body": " Products   For any differentiable functions and ,    "
 },
@@ -2192,7 +2228,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "deriv_combinations.html#deriv_combinations-5",
   "type": "Theorem",
-  "number": "80",
+  "number": "82",
   "title": "Quotients.",
   "body": " Quotients   For any differentiable functions and , for any where ,   "
 },
@@ -2201,7 +2237,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "deriv_combinations.html#deriv_combinations-6",
   "type": "Theorem",
-  "number": "81",
+  "number": "83",
   "title": "Compositions.",
   "body": " Compositions   For any differentiable functions and ,    "
 },
@@ -2228,7 +2264,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "deriv_shortcuts-5.html#deriv_shortcuts-5-2",
   "type": "Example",
-  "number": "82",
+  "number": "84",
   "title": "The Derivative of <span class=\"process-math\">\\(\\tan(x)\\)<\/span>.",
   "body": " The Derivative of   Let consider . Then    "
 },
@@ -2237,7 +2273,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "deriv_shortcuts-5.html#deriv_shortcuts-5-3",
   "type": "Example",
-  "number": "83",
+  "number": "85",
   "title": "The Derivative of <span class=\"process-math\">\\(\\sec(x)\\)<\/span>.",
   "body": " The Derivative of   Let . Then    "
 },
